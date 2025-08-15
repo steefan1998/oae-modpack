@@ -1,0 +1,324 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "stellaris"
+	group: "78E50CC315BEF142"
+	icon: {
+		id: "stellaris:rocket_station"
+	}
+	id: "0D79C8F6078DAE3B"
+	images: [{
+		height: 5.0d
+		image: "stellaris:block/moon_globe"
+		rotation: 0.0d
+		width: 5.0d
+		x: 2.5d
+		y: -3.0d
+	}]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			id: "37E261769129C7D3"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "24331F4B081050FE"
+					table_id: 2781548154668699194L
+					type: "random"
+				}
+				{
+					id: "7E72F90E68829BEC"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				count: 10L
+				id: "2F6244F73184B22F"
+				item: { count: 10, id: "stellaris:steel_ingot" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["37E261769129C7D3"]
+			id: "42E1B394CB4304EA"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "079688ABF3A6EDFF"
+					table_id: 2781548154668699194L
+					type: "random"
+				}
+				{
+					id: "5AE2C312F299C4E9"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				id: "0D9E132FB5F1D8C4"
+				item: { count: 1, id: "stellaris:water_pump" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["42E1B394CB4304EA"]
+			id: "35E1E5745639FE70"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0A94EC25B6340054"
+					table_id: 2781548154668699194L
+					type: "random"
+				}
+				{
+					id: "7ADF705D164B7A03"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				id: "058CDAF060E4158A"
+				item: { count: 1, id: "stellaris:coal_generator" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["42E1B394CB4304EA"]
+			id: "437372E566AB6166"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "14F45786E3E53D4E"
+					table_id: 2781548154668699194L
+					type: "random"
+				}
+				{
+					id: "3F735B24C07DEE44"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				id: "6F716597B1CD11DC"
+				item: { count: 1, id: "stellaris:water_separator" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["42E1B394CB4304EA"]
+			id: "62801F536D746A47"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "65E6304CAF21D202"
+					table_id: 2781548154668699194L
+					type: "random"
+				}
+				{
+					id: "697ACEB6A9753B34"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "6F7DF11C5AACC6F8"
+					item: { count: 1, id: "stellaris:space_suit_helmet" }
+					type: "item"
+				}
+				{
+					id: "790676E792DC46EA"
+					item: { components: { "stellaris:fluid": { amounts: [L; 0L, 1000L ], fluids: [ "minecraft:empty", "stellaris:diesel" ] } }, count: 1, id: "stellaris:space_suit_chestplate" }
+					type: "item"
+				}
+				{
+					id: "7B73907EA9F21894"
+					item: { count: 1, id: "stellaris:space_suit_leggings" }
+					type: "item"
+				}
+				{
+					id: "2A2482DC172B4A90"
+					item: { count: 1, id: "stellaris:space_suit_boots" }
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["62801F536D746A47"]
+			hide_details_until_startable: false
+			id: "414402B97256AFBA"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "16CDBA6E9283F291"
+					table_id: 2781548154668699194L
+					type: "random"
+				}
+				{
+					id: "5D159EAA352424B4"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				id: "286486C55CC1D8CA"
+				item: { components: { "stellaris:fluid": { amounts: [L;0L], fluids: ["minecraft:empty"] } }, count: 1, id: "stellaris:oxygen_tank" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"42E1B394CB4304EA"
+				"437372E566AB6166"
+				"35E1E5745639FE70"
+			]
+			id: "4D0B2795BB04E43A"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5A9DC77806871E15"
+					table_id: 2781548154668699194L
+					type: "random"
+				}
+				{
+					id: "4F1991DE26916A04"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				id: "354D0A09755C97D5"
+				item: { components: { "stellaris:energy": 0 }, count: 1, id: "stellaris:oil_finder" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4D0B2795BB04E43A"]
+			id: "5A30F8F791DB4380"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "71E1D67EC6846458"
+					table_id: 2781548154668699194L
+					type: "random"
+				}
+				{
+					id: "50201E10AC7AE8D2"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				id: "126D0751B55E4B14"
+				item: { count: 1, id: "stellaris:pumpjack" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A30F8F791DB4380"]
+			id: "38899A60E6E69805"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "6D6CAF92942350A5"
+					table_id: 2781548154668699194L
+					type: "random"
+				}
+				{
+					id: "5C3BBAC6FF439E90"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				id: "170475718F2425BE"
+				item: { count: 1, id: "stellaris:fuel_refinery" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["4D0B2795BB04E43A"]
+			id: "41193B01C94809F5"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1AFFE213C8B4B639"
+					table_id: 2781548154668699194L
+					type: "random"
+				}
+				{
+					id: "71A9E4BD8E9FE5E4"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				id: "5B5484CF1D66B40F"
+				item: { count: 1, id: "stellaris:rocket_station" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["41193B01C94809F5"]
+			id: "2E3CC85833793A11"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "434B12DA87065847"
+					table_id: 2781548154668699194L
+					type: "random"
+				}
+				{
+					id: "292F787E8136FB00"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				count: 9L
+				id: "0CC8A5AFBAAB770D"
+				item: { count: 1, id: "stellaris:rocket_launch_pad" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["2E3CC85833793A11"]
+			icon: {
+				id: "stellaris:moon_stone"
+			}
+			id: "4957B90947BCEFD6"
+			size: 5.0d
+			tasks: [{
+				dimension: "stellaris:moon"
+				id: "260644FE079DF7EA"
+				type: "dimension"
+			}]
+			x: 5.0d
+			y: 3.5d
+		}
+	]
+}

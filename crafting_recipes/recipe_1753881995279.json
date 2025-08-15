@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ABC",
+    "DEF",
+    " G "
+  ],
+  "key": {
+    "A": {
+      "item": "mekanism:alloy_reinforced"
+    },
+    "B": {
+      "item": "allthemodium:allthemodium_pickaxe"
+    },
+    "C": {
+      "item": "mekanism:alloy_reinforced"
+    },
+    "D": {
+      "item": "mekanism:alloy_reinforced"
+    },
+    "E": {
+      "item": "mekanism:alloy_atomic"
+    },
+    "F": {
+      "item": "mekanism:alloy_reinforced"
+    },
+    "G": {
+      "item": "mekanism:ingot_refined_obsidian"
+    }
+  },
+  "result": {
+    "id": "mekanism:atomic_disassembler",
+    "count": 1
+  }
+}

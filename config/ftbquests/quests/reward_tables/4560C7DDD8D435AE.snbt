@@ -1,0 +1,25 @@
+{
+	id: "4560C7DDD8D435AE"
+	loot_crate: {
+		color: 16777215
+		drops: {
+			boss: 0
+			monster: 0
+			passive: 0
+		}
+		string_id: "ae2"
+	}
+	loot_size: 1
+	order_index: 0
+	rewards: [
+		{ id: "7763CE4E84339BD9", item: { count: 1, id: "ae2:cell_component_1k" } }
+		{
+			count: 4
+			id: "724FE204A45818E0"
+			item: {
+				count: 1
+				id: "ae2:certus_quartz_crystal"
+			}
+		}
+	]
+}

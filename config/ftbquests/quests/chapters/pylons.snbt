@@ -1,0 +1,78 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "pylons"
+	group: "78E50CC315BEF142"
+	icon: {
+		id: "pylons:harvester_pylon"
+	}
+	id: "045641F16169D6B8"
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["5F08FD0605B0926D"]
+			id: "19063629ACCF5B6C"
+			tasks: [{
+				id: "2653D37FACA81BA4"
+				item: { count: 1, id: "pylons:expulsion_pylon" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["5F08FD0605B0926D"]
+			id: "1480B4B68A3B1D03"
+			tasks: [{
+				id: "6F2A3C062C787A26"
+				item: { count: 1, id: "pylons:infusion_pylon" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["5F08FD0605B0926D"]
+			id: "58D6F4275E00BE59"
+			tasks: [{
+				id: "74903346C94108DB"
+				item: { count: 1, id: "pylons:harvester_pylon" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5F08FD0605B0926D"]
+			id: "04FE952419FA9AC9"
+			tasks: [{
+				id: "094783DFDB28A9E2"
+				item: { count: 1, id: "pylons:interdiction_pylon" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			id: "5F08FD0605B0926D"
+			tasks: [{
+				id: "53D739A022FB1840"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1480B4B68A3B1D03"]
+			id: "5B7B4613A75DA03A"
+			tasks: [{
+				id: "621169F233C1C48D"
+				item: { count: 1, id: "pylons:potion_filter" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -1.5d
+		}
+	]
+}

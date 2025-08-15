@@ -1,0 +1,43 @@
+{
+	id: "00DF885468A5F95B"
+	loot_crate: {
+		color: 16777215
+		drops: {
+			boss: 0
+			monster: 0
+			passive: 0
+		}
+		string_id: "extreme_reactors"
+	}
+	loot_size: 1
+	order_index: 4
+	rewards: [
+		{
+			count: 5
+			id: "3F00925271D1A2F7"
+			item: {
+				count: 1
+				id: "alltheores:raw_uranium"
+			}
+			weight: 25.0f
+		}
+		{
+			count: 10
+			id: "2B741DF39D3E3C78"
+			item: {
+				count: 1
+				id: "bigreactors:basic_reactorcasing"
+			}
+			weight: 5.0f
+		}
+		{
+			count: 20
+			id: "07337E2B72A8420E"
+			item: {
+				count: 1
+				id: "alltheores:steel_ingot"
+			}
+			weight: 10.0f
+		}
+	]
+}

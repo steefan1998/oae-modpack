@@ -1,0 +1,13 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ars_noveau"
+	group: "4A0FF5FA9F6D1BA0"
+	icon: {
+		id: "ars_nouveau:novice_spell_book"
+	}
+	id: "27BA29C7CF508F81"
+	order_index: 2
+	quest_links: [ ]
+	quests: [ ]
+}

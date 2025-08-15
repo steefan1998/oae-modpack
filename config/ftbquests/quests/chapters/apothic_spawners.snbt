@@ -1,0 +1,22 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "apothic_spawners"
+	group: "4A0FF5FA9F6D1BA0"
+	icon: {
+		id: "minecraft:spawner"
+	}
+	id: "34D5C7DAFB2A8C72"
+	order_index: 4
+	quest_links: [ ]
+	quests: [{
+		id: "6F652247A4A5EFD8"
+		tasks: [{
+			id: "5D202D85E6B4FFE1"
+			item: { count: 1, id: "minecraft:spawner" }
+			type: "item"
+		}]
+		x: 0.0d
+		y: 0.0d
+	}]
+}

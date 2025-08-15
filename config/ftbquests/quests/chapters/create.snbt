@@ -1,0 +1,13 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "create"
+	group: "78E50CC315BEF142"
+	icon: {
+		id: "create:cogwheel"
+	}
+	id: "3C66C29AA17BB061"
+	order_index: 1
+	quest_links: [ ]
+	quests: [ ]
+}

@@ -1,0 +1,13 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "natures_aura"
+	group: "4A0FF5FA9F6D1BA0"
+	icon: {
+		id: "naturesaura:eye"
+	}
+	id: "537E12FB7E3428F7"
+	order_index: 1
+	quest_links: [ ]
+	quests: [ ]
+}

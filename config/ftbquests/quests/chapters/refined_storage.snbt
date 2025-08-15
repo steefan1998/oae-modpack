@@ -1,0 +1,13 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "refined_storage"
+	group: "3EA439FDF0ECB3D6"
+	icon: {
+		id: "refinedstorage:controller"
+	}
+	id: "3B32FD4A6B0C9AFB"
+	order_index: 2
+	quest_links: [ ]
+	quests: [ ]
+}

@@ -1,0 +1,28 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "extreme_reactors"
+	group: "78E50CC315BEF142"
+	icon: {
+		id: "bigreactors:basic_reactorcasing"
+	}
+	id: "198942771DA16751"
+	order_index: 4
+	quest_links: [ ]
+	quests: [{
+		id: "29510A0CBB2107A5"
+		rewards: [{
+			exclude_from_claim_all: true
+			id: "06F202D14D58E21E"
+			table_id: 62918815920814427L
+			type: "random"
+		}]
+		tasks: [{
+			id: "4A5A0C29E21CE8BF"
+			item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:ingots/uranium)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+			type: "item"
+		}]
+		x: 0.0d
+		y: -0.5d
+	}]
+}

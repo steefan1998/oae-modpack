@@ -1,0 +1,41 @@
+{
+	id: "35D758B1677E66E2"
+	loot_crate: {
+		color: 16777215
+		drops: {
+			boss: 0
+			monster: 0
+			passive: 0
+		}
+		string_id: "mekanism"
+	}
+	loot_size: 1
+	order_index: 2
+	rewards: [
+		{
+			count: 3
+			id: "1DC7860351C03892"
+			item: {
+				count: 1
+				id: "mekanism:ingot_steel"
+			}
+			weight: 65.0f
+		}
+		{
+			id: "399EF8EB88DFE5E2"
+			item: {
+				count: 1
+				id: "mekanism:basic_control_circuit"
+			}
+			weight: 12.0f
+		}
+		{
+			id: "0DF8BC929DDFFEDF"
+			item: {
+				count: 1
+				id: "mekanism:alloy_infused"
+			}
+			weight: 31.0f
+		}
+	]
+}

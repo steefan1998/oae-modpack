@@ -1,0 +1,273 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "allthemodium"
+	group: "7014398EF1782BCE"
+	icon: {
+		id: "allthemodium:allthemodium_ingot"
+	}
+	id: "3A0966132A73DBAE"
+	images: [
+		{
+			height: 1.0d
+			image: "allthemodium:block/allthemodium_slate_ore"
+			rotation: 0.0d
+			width: 1.0d
+			x: -1.5d
+			y: -1.5d
+		}
+		{
+			height: 1.0d
+			image: "allthemodium:block/teleport_pad_top"
+			rotation: 0.0d
+			width: 1.0d
+			x: 3.5d
+			y: -1.5d
+		}
+	]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["21D16C7D96D94750"]
+			id: "30F4CDF3935BE673"
+			rewards: [{
+				id: "2F7D8AC34561FC7D"
+				item: {
+					count: 1
+					id: "allthemodium:raw_allthemodium"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "23BF8A2B8A4024B7"
+				item: { count: 1, id: "allthemodium:raw_allthemodium" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 0.0d
+		}
+		{
+			id: "21D16C7D96D94750"
+			rewards: [
+				{
+					id: "5FCBF402FC32E926"
+					item: {
+						count: 1
+						id: "lootbundles:loot_bundle"
+					}
+					type: "item"
+				}
+				{
+					count: 5
+					id: "1CBD998CCC396176"
+					item: {
+						count: 1
+						id: "lootbundles:fragment"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				biome: "minecraft:deep_dark"
+				icon: {
+					id: "minecraft:sculk_catalyst"
+				}
+				id: "075A65CB7E678BC1"
+				type: "biome"
+			}]
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6DF7B462BFA8F296"]
+			id: "1476D1B9AA4C712F"
+			rewards: [{
+				id: "172B578FC4B772BC"
+				item: {
+					count: 1
+					id: "lootbundles:loot_bundle"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6E8A2629AD8C1D93"
+				item: { count: 1, id: "allthemodium:teleport_pad" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1476D1B9AA4C712F"]
+			id: "4321D45364B34DF0"
+			rewards: [{
+				count: 3
+				id: "6CA8395D9C273059"
+				item: {
+					count: 1
+					id: "allthemodium:raw_allthemodium"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				dimension: "allthemodium:mining"
+				icon: {
+					id: "minecraft:netherite_pickaxe"
+				}
+				id: "7A665EFD3193ABB0"
+				type: "dimension"
+			}]
+			x: 5.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1476D1B9AA4C712F"]
+			id: "6F05E88CA8DAE9D7"
+			rewards: [{
+				count: 3
+				id: "1EAC35034CE5CF13"
+				item: {
+					count: 1
+					id: "allthemodium:raw_vibranium"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				dimension: "allthemodium:the_other"
+				icon: {
+					id: "allthemodium:ancient_stone"
+				}
+				id: "4E0B255A2434251E"
+				type: "dimension"
+			}]
+			x: 5.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1476D1B9AA4C712F"]
+			icon: {
+				id: "minecraft:grass_block"
+			}
+			id: "343CA2F2F3EA5AE2"
+			rewards: [
+				{
+					id: "1CDDB56225A50A3E"
+					item: {
+						count: 1
+						id: "lootbundles:loot_bundle"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "338908B2EB448524"
+					item: {
+						count: 1
+						id: "lootbundles:fragment"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				dimension: "allthemodium:the_beyond"
+				id: "272E1920CBFF7AD3"
+				type: "dimension"
+			}]
+			x: 5.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["30F4CDF3935BE673"]
+			id: "6DF7B462BFA8F296"
+			rewards: [{
+				count: 5
+				id: "687F819F9DA94A43"
+				item: {
+					count: 1
+					id: "allthemodium:allthemodium_nugget"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "195B3233BA47BE1E"
+				item: { count: 1, id: "allthemodium:allthemodium_ingot" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4A7C12CDCC84B12E"]
+			id: "73D4DEF35CA33ACB"
+			tasks: [{
+				id: "2433203574B4DB30"
+				item: { count: 1, id: "allthemodium:raw_vibranium" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["73D4DEF35CA33ACB"]
+			id: "623610134C5D76E9"
+			tasks: [{
+				id: "61A8FB9083E9BBBF"
+				item: { count: 1, id: "allthemodium:vibranium_ingot" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["21D16C7D96D94750"]
+			id: "4A7C12CDCC84B12E"
+			tasks: [{
+				dimension: "minecraft:the_nether"
+				icon: {
+					id: "minecraft:netherrack"
+				}
+				id: "4326ECE1A095AC96"
+				type: "dimension"
+			}]
+			x: -3.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["4A7C12CDCC84B12E"]
+			id: "1FD89113BA0FFEE4"
+			tasks: [{
+				dimension: "minecraft:the_end"
+				icon: {
+					id: "minecraft:end_stone"
+				}
+				id: "3640ACDFA5ABC046"
+				type: "dimension"
+			}]
+			x: -3.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["1FD89113BA0FFEE4"]
+			id: "64C09F78788A63FE"
+			tasks: [{
+				id: "291EF50B04C589B0"
+				item: { count: 1, id: "allthemodium:raw_unobtainium" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["64C09F78788A63FE"]
+			id: "1A86CC3BC362CF82"
+			tasks: [{
+				id: "6EDF5440543158BE"
+				item: { count: 1, id: "allthemodium:unobtainium_ingot" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 3.0d
+		}
+	]
+}

@@ -1,0 +1,415 @@
+{
+	chapter.004FB288281E8E79.title: "Generated chapter of all items in search creative tab [83980]"
+	chapter.045641F16169D6B8.title: "Pylons"
+	chapter.0D79C8F6078DAE3B.title: "Stellaris"
+	chapter.0DFBD43183CFC584.title: "Powah"
+	chapter.1489C1E608B60D6C.title: "Introduction"
+	chapter.175F3B2458D7207F.title: "Iron's Spells and Spellbooks"
+	chapter.198942771DA16751.title: "Extreme Reactors"
+	chapter.1E7AC5EEC623F654.title: "Applied Energistics 2"
+	chapter.228F891E9F82134C.title: "Mekanism"
+	chapter.22B3A75307BB46B7.title: "Basic Storage"
+	chapter.27BA29C7CF508F81.title: "Ars Noveau"
+	chapter.2874FB21096BF273.title: "Twilight Forest"
+	chapter.2C151474975E391A.title: "ProjectE"
+	chapter.34D5C7DAFB2A8C72.title: "Apothic Spawners"
+	chapter.3A0966132A73DBAE.title: "Allthemodium"
+	chapter.3B32FD4A6B0C9AFB.title: "Refined Storage"
+	chapter.3C66C29AA17BB061.title: "Create"
+	chapter.42253F35F0F1CB5E.title: "Iron Furnaces"
+	chapter.4FCA5446583C5765.title: "Generated chapter of all items in search creative tab [83980]"
+	chapter.537E12FB7E3428F7.title: "Nature's Aura"
+	chapter.6C3A51E9C9413652.title: "Generated chapter of all items in search creative tab [83980]"
+	chapter_group.3EA439FDF0ECB3D6.title: "Storage"
+	chapter_group.4A0FF5FA9F6D1BA0.title: "Magic"
+	chapter_group.5366FA713229B022.title: "OAE Basic"
+	chapter_group.7014398EF1782BCE.title: "Exploration"
+	chapter_group.78E50CC315BEF142.title: "Tech"
+	file.0000000000000001.title: "OAE Quests"
+	quest.0201F49E74B4A40D.quest_subtitle: "{count:1,id:\"refinedstorage_mekanism_integration:1024b_chemical_storage_block\"}"
+	quest.03EA8538A3C32B42.quest_desc: ["Why smelt raw ore when you can smash it first and get double the goods? Ore Hammers let you crush ores into dust, which smelt into ingots — twice the profit for the same mining effort."]
+	quest.03EA8538A3C32B42.quest_subtitle: "Ore Duplication"
+	quest.03EA8538A3C32B42.title: "Smash to Success"
+	quest.06B6DE596A303717.quest_desc: ["A simple band of iron, yet its potential is limitless. The Iron Band is the base component for some of the most powerful artifacts you will ever craft. Though humble in appearance, it will soon carry powers beyond mortal imagination."]
+	quest.06B6DE596A303717.quest_subtitle: "\"With the right elements, this ring can command the very skies.\""
+	quest.06B6DE596A303717.title: "The First Ring"
+	quest.079BA4C615B335D2.quest_desc: ["Blaze rods are used to make blaze powder, which is crucial for crafting Eyes of Ender, the key to finding the stronghold and activating The End portal."]
+	quest.079BA4C615B335D2.quest_subtitle: "Get blaze rods from Blaze"
+	quest.079BA4C615B335D2.title: "Find Blaze Rods"
+	quest.0A7C192D09D2072A.quest_desc: ["Dark Matter armor offers near-invincibility compared to diamond. It’s heavy, unyielding, and radiates pure energy."]
+	quest.0A7C192D09D2072A.quest_subtitle: "\"Yet the void can be made even darker — and hotter.\""
+	quest.0A7C192D09D2072A.title: "Armor of the Void"
+	quest.0B3F37839CE5EE8B.quest_desc: ["Eyes of Ender are used to locate the stronghold and activate the End portal."]
+	quest.0B3F37839CE5EE8B.quest_subtitle: "Create Eyes of Ender."
+	quest.0B3F37839CE5EE8B.title: "Craft Eyes of Ender"
+	quest.0BA74DEBAC066BB7.quest_desc: ["Stone is your next step. Let’s get some better gear."]
+	quest.0BA74DEBAC066BB7.quest_subtitle: "Mine some Stone"
+	quest.0BA74DEBAC066BB7.title: "Down to Stone"
+	quest.0BEF2281D89581AF.quest_desc: ["Raw coal is fine, but true alchemists refine their fuel. With the Philosopher’s Stone, you can turn coal into Alchemical Coal, a more potent source of EMC and energy."]
+	quest.0BEF2281D89581AF.title: "Fueling the Future"
+	quest.0BF502A47F5CDFFE.quest_desc: ["You’ve mastered EMC basics, but now it’s time to forge a new substance — heavier than diamond, brimming with power. Dark Matter is the foundation of the strongest tools, armor, and relics."]
+	quest.0BF502A47F5CDFFE.quest_subtitle: "\"One piece is enough to start… but not enough to finish.\""
+	quest.0BF502A47F5CDFFE.title: "The Road to Darkness "
+	quest.0D83CBDA43A9E7C4.quest_desc: [
+		"This is not the end of this Modpack."
+		"You only finished vanilla Minecraft."
+	]
+	quest.0D83CBDA43A9E7C4.quest_subtitle: "Collect the Dragon Egg."
+	quest.0D83CBDA43A9E7C4.title: "The End?"
+	quest.100F6894F6532405.quest_desc: ["An Energy Collector slowly turns sunlight into EMC, which you can store in a Klein Star or feed into a Relay."]
+	quest.100F6894F6532405.quest_subtitle: "\"Brighter light means faster EMC.\""
+	quest.100F6894F6532405.title: "Light into Power"
+	quest.1476D1B9AA4C712F.quest_subtitle: "Make a teleport pad"
+	quest.1476D1B9AA4C712F.title: "Road to the Mining Dimension"
+	quest.1657EB6FE8B0941B.quest_subtitle: "{count:1,id:\"refinedstorage_mekanism_integration:1024b_chemical_storage_block\"}"
+	quest.17D989E3DC8836AE.quest_desc: ["Upgrade or craft a Diamond Furnace"]
+	quest.17D989E3DC8836AE.title: "Diamond Tier"
+	quest.184DAD3D8AADD514.quest_desc: [
+		"Diamonds are your gateway to powerful tools, enchanting setups, and armor. Time to go treasure hunting—dig smart, stay safe, and mine wisely to strike the glittering blue veins."
+		""
+		"Fortune I Book (optional, for better future mining yields)"
+	]
+	quest.184DAD3D8AADD514.title: "Diamond Hunt"
+	quest.18CEB841E41C8A64.quest_desc: ["Red Matter armor radiates destructive potential and offers absolute defense. Wearing it marks you as a master of alchemy."]
+	quest.18CEB841E41C8A64.quest_subtitle: "\"With Red Matter in your grasp, even the most mythical artifacts are now within reach.\""
+	quest.18CEB841E41C8A64.title: "Armor of the Sun"
+	quest.1A86CC3BC362CF82.quest_subtitle: "\"Smelt Unobtainium dust into ingots.\""
+	quest.1A86CC3BC362CF82.title: "Ultimate Metal"
+	quest.1C9FD8799059AE51.quest_desc: ["By combining the Iron Band with the winds themselves, you forge Swiftwolf’s Rending Gale. This ring grants the gift of flight, freeing you from the chains of gravity, and can push back enemies with a forceful gust. Handle it with care — and mind your EMC reserves."]
+	quest.1CC0E0810E1DAD10.quest_desc: [
+		"Crush Obsidian into Obsidian Dust."
+		""
+		"Infuse Obsidian Dust with Diamond Dust to make Refined Obsidian Dust."
+		""
+		"Place Refined Obsidian Dust into the Metallurgic Infuser as the infuse material."
+		""
+		"Insert Reinforced Alloy."
+		""
+		"Receive Atomic Alloy."
+	]
+	quest.1CC0E0810E1DAD10.quest_subtitle: "Highest-tier alloy, required for endgame items like Fusion Reactors and Digital Miners."
+	quest.1CC0E0810E1DAD10.title: "Atomic Alloy (Tier 3)"
+	quest.1DAC97F38AF17023.quest_desc: ["The demands of alchemy grow as your projects become grander. The Klein Star Drei offers a massive leap in storage capacity, giving you the freedom to perform larger transmutations without interruption. It’s like carrying a miniature sun in your pocket — though thankfully without the heat."]
+	quest.1DAC97F38AF17023.quest_subtitle: "\"But why stop at three, when the stars reach so much higher?\""
+	quest.1DAC97F38AF17023.title: "Mid-Game Battery"
+	quest.1E0DED2B3A60B41D.quest_desc: [
+		"Welcome to "
+		"&lOops! Almost Everything&r!"
+		"This Modpack is a kitchen sink modpack."
+		"Build for the players who loves &lalmost everything&r about modded Minecraft."
+		""
+		"{@pagebreak}"
+		""
+		"I hope you enjoy this"
+		""
+		"- Steef_an"
+	]
+	quest.1E0DED2B3A60B41D.title: "Welcome!"
+	quest.1FD89113BA0FFEE4.quest_desc: ["\"Travel to the End. Unobtainium is waiting — hidden in remote floating islands.\""]
+	quest.1FD89113BA0FFEE4.quest_subtitle: "Go to The End Highlands"
+	quest.1FD89113BA0FFEE4.title: "The Final Frontier"
+	quest.21D16C7D96D94750.quest_desc: ["In this biome can you only find &6&lAllthemodium Ore&r&r one of the most op ores in the game"]
+	quest.21D16C7D96D94750.quest_subtitle: "Visit The Deep Dark"
+	quest.21D16C7D96D94750.title: "First Spark"
+	quest.264B7B2FB97FABC2.quest_desc: [
+		"The Enrichment Chamber allows ore-doubling by processing ores into enriched forms, which can then be smelted into ingots. It also enriches coal into enriched carbon and makes other advanced materials."
+		""
+		""
+		"{@pagebreak}"
+		""
+		"Connect it to your power network for continuous operation."
+		""
+		"Pair it with the Crusher and Smelter for a full ore-processing chain."
+		""
+		"Can also enrich dusts, gems, and organic matter for other recipes."
+	]
+	quest.264B7B2FB97FABC2.quest_subtitle: " Create your first processing machine, capable of doubling ores and enriching certain materials."
+	quest.2943CDAC9EA1680B.quest_desc: [
+		"The Energized Smelter smelts ores, food, and other materials without needing coal or other fuel, running entirely on your power grid."
+		""
+		""
+		"{@pagebreak}"
+		""
+		"Combine it with an Enrichment Chamber for automatic ore-doubling."
+		""
+		"Can be upgraded into a Factory for faster processing."
+	]
+	quest.2943CDAC9EA1680B.quest_subtitle: "Build a furnace powered by electricity instead of fuel."
+	quest.29510A0CBB2107A5.title: "First Step to Reactors"
+	quest.29F28E63246095AA.quest_desc: ["This Factory upgrade is handy to use for electric machines"]
+	quest.29F28E63246095AA.quest_subtitle: "RF Power"
+	quest.29F28E63246095AA.title: "Factory Upgrade"
+	quest.2BC77C5DB4CEF1C0.quest_desc: ["Strongholds are large underground complexes that contain the End portal room. Careful navigation and mining will lead you there."]
+	quest.2BC77C5DB4CEF1C0.quest_subtitle: "Find the underground stronghold containing the End portal."
+	quest.2BC77C5DB4CEF1C0.title: "Locate the Stronghold"
+	quest.2D824B22F59727CE.quest_desc: ["You know the drill. Wood is life. Let’s get some."]
+	quest.2D824B22F59727CE.quest_subtitle: "Getting Wood."
+	quest.2D824B22F59727CE.title: "Punching Trees Like a Pro"
+	quest.2E3694ECD1EB74BE.quest_desc: ["Craft an Iron Furnace (tier 1 furnace)"]
+	quest.2E3694ECD1EB74BE.title: "Iron Start"
+	quest.2F67734029977B2F.quest_desc: ["With the Philosopher’s Stone in hand, you can now craft the Transmutation Table – the heart of ProjectE. This magical table will remember every item you feed it and allow you to recreate them later, as long as you have enough EMC."]
+	quest.2F67734029977B2F.title: "Your First Transmutation"
+	quest.30F4CDF3935BE673.quest_desc: ["Hunt for exposed AllTheModium ore in the Overworld’s Deep Dark biome."]
+	quest.30F4CDF3935BE673.quest_subtitle: "Locate and mine 1 AllTheModium Ore (must be mined manually with Netherite-pick level tool)"
+	quest.30F4CDF3935BE673.title: "The Legendary Metal"
+	quest.3220026292CE07DE.quest_desc: ["By infusing Dark Matter with Aeternalis Fuel, you ignite it into something even denser — Red Matter. This is the pinnacle of alchemical crafting, the core of the most powerful gear in existence."]
+	quest.3220026292CE07DE.quest_subtitle: "\"Red Matter burns brighter… and fuels ultimate creations.\""
+	quest.3220026292CE07DE.title: "Red as the End"
+	quest.343CA2F2F3EA5AE2.quest_subtitle: "There is nothing there only air"
+	quest.343CA2F2F3EA5AE2.title: "The Beyond"
+	quest.35D1279149500B15.quest_subtitle: "{count:1,id:\"refinedstorage_mekanism_integration:1024b_chemical_storage_block\"}"
+	quest.361771DE21F96F3C.quest_desc: ["The Nether is a dangerous place but necessary to find materials and locations to reach The End."]
+	quest.361771DE21F96F3C.quest_subtitle: "Travel to the Nether dimension."
+	quest.361771DE21F96F3C.title: "Build and Enter the Nether Portal"
+	quest.3742DF8022E5813D.quest_desc: ["By upgrading your Collector, you capture more light and produce EMC much faster."]
+	quest.3742DF8022E5813D.quest_subtitle: "\"But without a Relay, that energy goes nowhere.\""
+	quest.3742DF8022E5813D.title: "More Ampilified Light"
+	quest.376BFD46FD966B20.quest_desc: [
+		"The Wind Generator is a great early-to-mid game power source that produces energy day and night depending on biome wind strength and altitude."
+		""
+		"{@pagebreak}"
+		"Wind strength depends on biome and height (higher elevation means more power)."
+		"Avoid placing the generator indoors or underground."
+	]
+	quest.376BFD46FD966B20.quest_subtitle: "Set up a power generator that uses wind strength to produce energy continuously."
+	quest.376BFD46FD966B20.title: "Craft a Wind Generator"
+	quest.37E261769129C7D3.title: "Introduction to Stellaris"
+	quest.3E8F0083E365E90C.quest_desc: [
+		"The Solar Generator provides clean, renewable power without fuel or maintenance, perfect for sustainable energy in mid-game."
+		""
+		"{@pagebreak}"
+		""
+		"Make sure nothing blocks the sky above the generator (no roof or blocks)."
+		""
+		"Solar Generators produce no power at night or in low-light conditions."
+		""
+		"Use Energy Storage Units to save solar energy for nighttime use."
+	]
+	quest.3E8F0083E365E90C.quest_subtitle: "Create a renewable, passive energy source that generates power during daytime."
+	quest.3E8F0083E365E90C.title: "Craft a Solar Generator"
+	quest.42D73303D32FFC50.quest_desc: ["You are now wielding EMC in quantities most could only dream of. The Klein Star Vier stores enough energy to power a small empire. With this, long-term automation projects and massive material conversions become effortless. You are no longer simply a beginner in the ways of alchemy — you are becoming a true master."]
+	quest.42D73303D32FFC50.quest_subtitle: " \"The stars are almost within your grasp… one more step to perfection.\""
+	quest.42D73303D32FFC50.title: "Near-Endless Energy"
+	quest.4321D45364B34DF0.quest_subtitle: "All you can mine"
+	quest.4321D45364B34DF0.title: "The Mining Dimension"
+	quest.451C348AE7E8AE45.quest_desc: ["Take some time to explore the Mekanism mod. Read the official Mekanism wiki or in-game quest book. Understand its main features like ore processing, energy systems, and machines. This will help you plan your progression through the mod."]
+	quest.451C348AE7E8AE45.title: "Introduction to Mekanism"
+	quest.45F70ED3F9876A3D.quest_desc: ["Red Matter tools are the apex of mining and combat — capable of instant block destruction, wide-area attacks, and sheer speed unmatched by any other."]
+	quest.45F70ED3F9876A3D.quest_subtitle: "\"Only one step remains before your arsenal is complete.\""
+	quest.45F70ED3F9876A3D.title: "Crimson Edge"
+	quest.472A9D5E99497BE1.quest_desc: ["More power, more possibilities. Combining Alchemical Coal gives you Mobius Fuel – an even better source of EMC for your machines and transmutations."]
+	quest.472A9D5E99497BE1.title: "Mobius Advancement"
+	quest.4755856707FC42F0.title: "Beginning of Storage"
+	quest.47D0CEB88FDFD8EF.quest_desc: [
+		"Place Redstone in the Infuse Material slot."
+		""
+		"Insert Iron Ingots into the input slot."
+		""
+		"Wait for processing — each Iron + Redstone makes 1 Enriched Alloy."
+	]
+	quest.47D0CEB88FDFD8EF.quest_subtitle: "Essential for most Mekanism machines and basic upgrades."
+	quest.47D0CEB88FDFD8EF.title: "Enriched Alloy (Tier 1)"
+	quest.487F6B419368C3F1.quest_subtitle: " \"Why stop here? There’s an even greater power beyond Dark Matter.\""
+	quest.487F6B419368C3F1.title: "Master of Darkness"
+	quest.48D5682A5D800C3F.quest_desc: [
+		"The Combiner lets you turn dusts back into ores, useful when moving ore processing setups or storing materials efficiently."
+		""
+		""
+		"{@pagebreak}"
+		""
+		"Combine with Silk Touch harvesting for full ore recovery."
+		""
+		"Can be automated with item transporters."
+	]
+	quest.48D5682A5D800C3F.quest_subtitle: "Make a machine that combines dusts and cobblestone into ores, allowing you to recycle materials."
+	quest.4957B90947BCEFD6.title: "Visit The Moon"
+	quest.4A7C12CDCC84B12E.quest_desc: ["\"Vibranium can only be found in the Nether and The Other. Search near fortresses and in high ceilings.\""]
+	quest.4A7C12CDCC84B12E.quest_subtitle: "\"Stronger than Over Powered tools\""
+	quest.4A7C12CDCC84B12E.title: "Into the Nether"
+	quest.4BE3F36ACB8540C4.quest_desc: [
+		"Use a Crusher to turn Diamonds into Diamond Dust."
+		""
+		"Load the Infuser with Diamond Dust as the infuse type."
+		""
+		"Insert Enriched Alloy into the input slot."
+		""
+		"Get Reinforced Alloy."
+	]
+	quest.4BE3F36ACB8540C4.quest_subtitle: "Needed for mid-tier machines, teleporters, and advanced upgrades."
+	quest.4BE3F36ACB8540C4.title: "Reinforced Alloy (Tier 2)"
+	quest.5219C2EE933F2F5B.quest_desc: ["At last, you forge the Klein Star Sphere, a storage device so vast it can hold EMC for countless projects. This is the ultimate portable energy core before you ascend to the legendary Omega. With it, no creation is out of reach."]
+	quest.5219C2EE933F2F5B.quest_subtitle: "\"But there is still one star brighter than them all…\""
+	quest.5219C2EE933F2F5B.title: "The Sphere of Power"
+	quest.523A882970BD1167.quest_desc: [
+		"The Precision Sawmill yields more planks per log and produces sawdust, which can be used to craft Bio Fuel or compressed into Charcoal."
+		""
+		""
+		"{@pagebreak}"
+		""
+		"A great early-game tool for conserving wood."
+		""
+		"Works well in automated tree farms."
+	]
+	quest.523A882970BD1167.quest_subtitle: "Process wood into planks and sawdust with higher efficiency."
+	quest.52945954D2AB30C5.quest_subtitle: "{count:1,id:\"refinedstorage_mekanism_integration:1024b_chemical_storage_block\"}"
+	quest.54441BAFFD3AC217.quest_desc: ["The Heat Generator is a simple, early-game way to produce RF (Redstone Flux) energy using readily available heat sources without fuel consumption after setup."]
+	quest.54441BAFFD3AC217.quest_subtitle: "Craft a Heat Generator"
+	quest.55EC7EF18D350326.quest_desc: ["Tired of slow smelting? The Iron Furnace is your first step to faster and smarter cooking. It’s like a regular furnace, but... well, made of iron. And it works faster. Obviously."]
+	quest.55EC7EF18D350326.quest_subtitle: "More Power"
+	quest.55EC7EF18D350326.title: "Forged in Iron"
+	quest.56B1CA4BBB3908FC.quest_desc: ["By upgrading your Collector, you capture more light and produce EMC much faster."]
+	quest.56B1CA4BBB3908FC.quest_subtitle: "\"But without a Relay, that energy goes nowhere.\""
+	quest.56B1CA4BBB3908FC.title: "Amplified Light"
+	quest.5A6409D83AD8C651.quest_desc: ["Let’s try smelting that raw iron or iron dust. You’ll need fuel and a furnace."]
+	quest.5A6409D83AD8C651.title: "Smelt Like a Champ"
+	quest.60FAEC70FD52725F.quest_desc: [
+		"The Purification Chamber processes ores into three clumps per ore, which can then be refined into dusts and ingots, greatly boosting efficiency."
+		""
+		"{@pagebreak}"
+		""
+		"Needs a steady supply of oxygen gas — automate with pressurized tubes."
+		""
+		"Pair with Crusher + Enrichment Chamber + Smelting for the full chain."
+	]
+	quest.60FAEC70FD52725F.quest_subtitle: "Upgrade your ore-processing chain to triple output using oxygen gas."
+	quest.623610134C5D76E9.quest_subtitle: " \"Smelt Vibranium ore / dust into ingots.\""
+	quest.623610134C5D76E9.title: "Molten Might"
+	quest.62801F536D746A47.title: "Space Suit"
+	quest.62A6B4F6A676A1F7.quest_desc: [
+		"The Chemical Injection Chamber processes ores into four shards per ore, massively increasing output."
+		""
+		"{@pagebreak}"
+		""
+		""
+		"Requires Hydrogen Chloride gas, produced using Brine + Hydrogen."
+		""
+		"Needs complex automation to keep up with supply."
+	]
+	quest.62A6B4F6A676A1F7.quest_subtitle: "Unlock quadruple ore processing using Hydrogen Chloride gas."
+	quest.63707611D9F00047.quest_desc: [
+		"The Metallurgic Infuser is one of the core machines in Mekanism — it lets you combine base materials (like Iron) with infuse materials (like Redstone, Diamond Dust, or Refined Obsidian) to create advanced components."
+		""
+		""
+		"{@pagebreak}"
+		""
+		"For Power you can use Redstone dust"
+	]
+	quest.63707611D9F00047.quest_subtitle: "Understanding the Metallurgic Infuser"
+	quest.63707611D9F00047.title: "Make Your First Alloys"
+	quest.64C09F78788A63FE.quest_subtitle: "\"Mine Unobtainium ore with your strongest Vibranium pick.\""
+	quest.64C09F78788A63FE.title: "Unbreakable Treasure"
+	quest.6514505DC689C466.quest_desc: [" Time to gear up. A crafting table and some tools will get you started."]
+	quest.6514505DC689C466.quest_subtitle: "Make an Crafting Table"
+	quest.6514505DC689C466.title: "Tools of the Trade"
+	quest.67C8EDAC42EC1646.quest_desc: [
+		"The Advanced Solar Generator generates far more energy than a single basic Solar Generator and only requires one block of placement space. It’s also easier to maintain compared to setting up many individual panels."
+		""
+		""
+		"{@pagebreak}"
+		""
+		"It produces maximum output at noon with clear sky, so place it high up or in a desert biome for better sunlight."
+		""
+		"Works well when paired with Energy Cubes to store excess daytime power for night use."
+		""
+		"Multiple Advanced Solar Generators can be placed side-by-side without interference."
+	]
+	quest.67C8EDAC42EC1646.quest_subtitle: "Upgrade your Solar Generator into an Advanced Solar Generator for much higher daytime energy production."
+	quest.68B44ADB09905786.quest_desc: ["At the peak of fuel refinement stands Aeternalis Fuel. With it, you can power machines, craft Dark Matter, and fuel your future creations."]
+	quest.68B44ADB09905786.title: "Aeternalis Mastery"
+	quest.68DF8EF3EC8DD1EB.title: "Go to the Twilight Forest"
+	quest.692367113C89543D.quest_desc: ["The Omega is the largest Klein Star possible, capable of storing astronomical amounts of EMC."]
+	quest.692367113C89543D.quest_subtitle: "\"With enough stored EMC, you can automate its creation.\""
+	quest.692367113C89543D.title: "Star of Power"
+	quest.6A78433933D796A1.quest_desc: ["This is the final stage before facing the Ender Dragon. The End is a hostile place, so be ready!"]
+	quest.6A78433933D796A1.quest_subtitle: "Step through the portal and prepare for the battle ahead."
+	quest.6A78433933D796A1.title: "Enter The End"
+	quest.6AF7BB8EBBB98BB8.quest_desc: [
+		"The Crusher is essential for producing dusts, which can be smelted into ingots or used in advanced recipes. It’s also used for recycling items into raw forms."
+		""
+		""
+		"{@pagebreak}"
+		""
+		"Works well after an Enrichment Chamber for certain processing chains."
+		""
+		"Some items, like cobblestone, can be crushed into gravel, then sand, useful for building or automation."
+	]
+	quest.6AF7BB8EBBB98BB8.quest_subtitle: "Make a machine that crushes ores, ingots, and items into dusts or smaller forms."
+	quest.6B34361CBEF31C33.quest_desc: ["You’ve learned that EMC can’t be stored just anywhere — it needs a proper container. The Klein Star Ein is your first portable EMC battery, allowing you to store energy from your collectors and transmutation table to use on the go. Treat it like your magical wallet — always keep it charged."]
+	quest.6B34361CBEF31C33.quest_subtitle: "\"If one star isn’t enough… perhaps bigger stars shine brighter.\""
+	quest.6B34361CBEF31C33.title: "EMC Banking"
+	quest.6C8BA9D2B9C56349.quest_desc: ["Smelt Iron and craft Iron tools"]
+	quest.6C8BA9D2B9C56349.quest_subtitle: "Make iron tools"
+	quest.6C8BA9D2B9C56349.title: "Smelt and Gear Up"
+	quest.6D09C4AA1455ACDF.quest_desc: ["Craft the Iron → Gold Furnace Upgrade or directly craft a Gold Furnace"]
+	quest.6D09C4AA1455ACDF.title: "Golden Upgrade"
+	quest.6DF7B462BFA8F296.quest_subtitle: " \"Smelt your ore / dust into an ingot — feel the power!\""
+	quest.6DF7B462BFA8F296.title: "First Ingot"
+	quest.6F05E88CA8DAE9D7.quest_subtitle: "Most dangerous dimension"
+	quest.6F05E88CA8DAE9D7.title: "The Other"
+	quest.6F652247A4A5EFD8.title: "Getting Mob Spawners"
+	quest.710621536FFA3A1F.quest_desc: ["Your first star is functional, but its storage is small. By fusing EMC into its core, you can evolve it into Klein Star Zwei, increasing its capacity and reducing the need for constant recharging. Think of it as upgrading from a small pouch to a larger chest for your energy."]
+	quest.710621536FFA3A1F.quest_subtitle: " \"A greater Klein Star means more power… and more possibilities.\""
+	quest.710621536FFA3A1F.title: "Star Upgrade"
+	quest.73D4DEF35CA33ACB.quest_subtitle: "\"Mine your first Vibranium ore.\""
+	quest.73D4DEF35CA33ACB.title: "Strange Power"
+	quest.751FF79A6F18E584.quest_desc: ["Every great journey begins with curiosity. You have heard rumors of a mysterious art called “Equivalent Exchange” – a way to turn one object into another using its hidden value, called EMC. To start, gather some coal — your first stepping stone to power."]
+	quest.751FF79A6F18E584.title: "The Philosopher’s Beginning"
+	quest.7529D67CCE951C54.quest_desc: [
+		"Mine a minimum of 10 Obsidian blocks using the Diamond Pickaxe."
+		""
+		"\"Your new pickaxe moves like a knife through butter. Obsidian stands no chance. Time to gather enough to build... well, something bigger.\""
+	]
+	quest.7529D67CCE951C54.quest_subtitle: "Acquire Diamond Pickaxe and Obsidian"
+	quest.7529D67CCE951C54.title: "Diamonds and Beyond"
+	quest.75351AA3883BB055.quest_desc: [
+		"The Osmium Compressor is used for producing advanced alloys and components, like Glowstone Ingots and refined obsidian materials."
+		""
+		""
+		"{@pagebreak}"
+		""
+		"Needs a steady supply of Osmium Ingots."
+		""
+		"Pair with Metallurgic Infuser for full alloy production."
+	]
+	quest.75351AA3883BB055.quest_subtitle: "Create a machine that compresses Osmium into advanced components."
+	quest.761D471C07FB12D2.quest_desc: ["Ender Pearls are combined with blaze powder to create Eyes of Ender, which help locate the stronghold."]
+	quest.761D471C07FB12D2.quest_subtitle: "Obtain at least 12 Ender Pearls."
+	quest.761D471C07FB12D2.title: "Collect Ender Pearls"
+	quest.795117E4096CED26.quest_subtitle: "There are some Mekanism Power Options you can use"
+	quest.795117E4096CED26.title: "Mekanism Power Options"
+	quest.7AB6BE0C78A8D36F.quest_subtitle: "{count:1,id:\"refinedstorage_mekanism_integration:1024b_chemical_storage_block\"}"
+	quest.7F6C4C5E647A4816.quest_desc: [
+		"Welcome to "
+		"&lOops! Almost Everything! &r"
+		"This modpack is based of most of the kitchensink modpacks."
+		"It brings almost everything you need Technical mods, Magic mods and more."
+		"I hope you like it - Steef_an"
+		""
+		""
+		"{@pagebreak}"
+		""
+		"Usefull Commands"
+		""
+		"/sethome \"To Set Your Home\""
+		"/home \"To Go to Your Home\""
+		"/back \"To Your Last Visited Place\""
+		"/tpa \"Asking for Teleporting to your friend\""
+	]
+	quest.7F6C4C5E647A4816.quest_subtitle: "A start of your adventure"
+	reward_table.00DF885468A5F95B.title: "Extreme_Reactors"
+	reward_table.269A0B4F34ABCE3A.title: "LootBag"
+	reward_table.3518996B8FBB64BB.title: "ProjectE"
+	reward_table.35D758B1677E66E2.title: "Mekanism"
+	reward_table.4560C7DDD8D435AE.title: "AE2"
+	task.0351093A4A2D8014.title: "Any #c:raw_materials/osmium"
+	task.0E4E43BB14D72C93.title: "Any #c:gems/fluorite"
+	task.0F00CF5DE064A239.title: "Welcome"
+	task.2EE0242C34EDF60D.title: "Power options"
+	task.38FBE2C05DFBAD28.title: "Welcome"
+	task.4815F4461C8D3D5E.title: "Any #minecraft:logs"
+	task.4A5A0C29E21CE8BF.title: "Any #c:ingots/uranium"
+	task.53D739A022FB1840.title: "Pylons"
+	task.5E8AE18501EA659C.title: "Chest"
+	task.70DBB72B860CF760.title: "Kill The Naga"
+	task.7BB13338317963A6.title: "Any #alltheores:ore_hammers"
+}

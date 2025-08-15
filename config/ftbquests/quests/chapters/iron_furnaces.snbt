@@ -1,0 +1,72 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "iron_furnaces"
+	group: "78E50CC315BEF142"
+	icon: {
+		id: "ironfurnaces:iron_furnace"
+	}
+	id: "42253F35F0F1CB5E"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			id: "2E3694ECD1EB74BE"
+			rewards: [{
+				id: "3864129814AFC7E5"
+				item: {
+					count: 1
+					id: "lootbundles:loot_bundle"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "0A281C25D576AB28"
+				item: { count: 1, id: "ironfurnaces:iron_furnace" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2E3694ECD1EB74BE"]
+			id: "6D09C4AA1455ACDF"
+			rewards: [{
+				count: 2
+				id: "08F44C3BE8712F00"
+				item: {
+					count: 1
+					id: "lootbundles:loot_bundle"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6EF39DF49853E178"
+				item: { count: 1, id: "ironfurnaces:gold_furnace" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["6D09C4AA1455ACDF"]
+			id: "17D989E3DC8836AE"
+			rewards: [{
+				count: 3
+				id: "15419FADFA20F4AF"
+				item: {
+					count: 1
+					id: "lootbundles:loot_bundle"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "712BBEB064BA62F2"
+				item: { count: 1, id: "ironfurnaces:diamond_furnace" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 3.0d
+		}
+	]
+}

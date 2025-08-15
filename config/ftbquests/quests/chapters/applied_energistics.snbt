@@ -1,0 +1,22 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "applied_energistics"
+	group: "3EA439FDF0ECB3D6"
+	icon: {
+		id: "ae2:drive"
+	}
+	id: "1E7AC5EEC623F654"
+	order_index: 1
+	quest_links: [ ]
+	quests: [{
+		id: "729A8BD73A084E7F"
+		tasks: [{
+			id: "7C2AF391CE35736F"
+			item: { count: 1, id: "ae2:meteorite_compass" }
+			type: "item"
+		}]
+		x: 0.0d
+		y: 0.0d
+	}]
+}

@@ -1,0 +1,2604 @@
+{
+  "neoforge-21.1.200 (modloader)": {
+    "jarName": "neoforge-21.1.200 (modloader)",
+    "modId": "neoforge",
+    "version": "neoforge-21.1.200"
+  },
+  "[1.21.1] SecurityCraft v1.10.jar": {
+    "jarName": "[1.21.1] SecurityCraft v1.10.jar",
+    "modId": "securitycraft",
+    "version": "1.10"
+  },
+  "[neoforge]ctov-3.5.9a.jar": {
+    "jarName": "[neoforge]ctov-3.5.9a.jar",
+    "modId": "ctov",
+    "version": "3.5.9a"
+  },
+  "actuallyadditions-1.3.19+mc1.21.1.jar": {
+    "jarName": "actuallyadditions-1.3.19+mc1.21.1.jar",
+    "modId": "actuallyadditions",
+    "version": "1.3.19"
+  },
+  "AdditionalEnchantedMiner-1.21.1-neoforge-21.1.130.jar": {
+    "jarName": "AdditionalEnchantedMiner-1.21.1-neoforge-21.1.130.jar",
+    "modId": "quarryplus",
+    "version": "21.1.130"
+  },
+  "addonslib-neoforge-1.21.1-1.6.1.jar": {
+    "jarName": "addonslib-neoforge-1.21.1-1.6.1.jar",
+    "modId": "addonslib",
+    "version": "1.21.1-1.6.1"
+  },
+  "advancednetherite-neoforge-2.3.0-1.21.1.jar": {
+    "jarName": "advancednetherite-neoforge-2.3.0-1.21.1.jar",
+    "modId": "advancednetherite",
+    "version": "2.3.0"
+  },
+  "AdvancementPlaques-1.21.1-neoforge-1.6.8.jar": {
+    "jarName": "AdvancementPlaques-1.21.1-neoforge-1.6.8.jar",
+    "modId": "advancementplaques",
+    "version": "1.6.8"
+  },
+  "AE2-Things-1.4.2-beta.jar": {
+    "jarName": "AE2-Things-1.4.2-beta.jar",
+    "modId": "ae2things",
+    "version": "1.4.2-beta"
+  },
+  "ae2ct-1.21.1-1.1.0.jar": {
+    "jarName": "ae2ct-1.21.1-1.1.0.jar",
+    "modId": "ae2ct",
+    "version": "1.21.1-1.1.0"
+  },
+  "ae2importexportcard-1.21-1.4.0.jar": {
+    "jarName": "ae2importexportcard-1.21-1.4.0.jar",
+    "modId": "ae2importexportcard",
+    "version": "1.21-1.4.0"
+  },
+  "ae2jeiintegration-1.2.0.jar": {
+    "jarName": "ae2jeiintegration-1.2.0.jar",
+    "modId": "ae2jeiintegration",
+    "version": "1.2.0"
+  },
+  "ae2labeledpatterns-1.0.5.jar": {
+    "jarName": "ae2labeledpatterns-1.0.5.jar",
+    "modId": "ae2labeledpatterns",
+    "version": "1.0.5"
+  },
+  "AE2MEGAThings-1.21.1-2.0.4.jar": {
+    "jarName": "AE2MEGAThings-1.21.1-2.0.4.jar",
+    "modId": "ae2_mega_things",
+    "version": "2.0.4"
+  },
+  "AE2NetworkAnalyzer-1.21-2.1.3-neoforge.jar": {
+    "jarName": "AE2NetworkAnalyzer-1.21-2.1.3-neoforge.jar",
+    "modId": "ae2netanalyser",
+    "version": "1.21-2.1.3-neoforge"
+  },
+  "ae2wtlib-19.2.5.jar": {
+    "jarName": "ae2wtlib-19.2.5.jar",
+    "modId": "ae2wtlib",
+    "version": "19.2.5"
+  },
+  "ae_better_villagers-1.15.1.b.jar": {
+    "jarName": "ae_better_villagers-1.15.1.b.jar",
+    "modId": "ae_better_villagers",
+    "version": "1.15.1.b"
+  },
+  "ae_pattern_improve-1.0-SNAPSHOT.jar": {
+    "jarName": "ae_pattern_improve-1.0-SNAPSHOT.jar",
+    "modId": "ae_pattern_improve",
+    "version": "1.0-SNAPSHOT"
+  },
+  "aeinfinitybooster-neoforge-1.21.1-1.0.0.52.jar": {
+    "jarName": "aeinfinitybooster-neoforge-1.21.1-1.0.0.52.jar",
+    "modId": "aeinfinitybooster",
+    "version": "1.21.1-1.0.0.52"
+  },
+  "AI-Improvements-1.21-0.5.3.jar": {
+    "jarName": "AI-Improvements-1.21-0.5.3.jar",
+    "modId": "aiimprovements",
+    "version": "0.5.3"
+  },
+  "AkashicTome-1.8-29.jar": {
+    "jarName": "AkashicTome-1.8-29.jar",
+    "modId": "akashictome",
+    "version": "1.8-29"
+  },
+  "allthecompressed-1.21.1-4.2.0.jar": {
+    "jarName": "allthecompressed-1.21.1-4.2.0.jar",
+    "modId": "allthecompressed",
+    "version": "4.2.0"
+  },
+  "alltheleaks-0.1.27-beta+1.21.1-neoforge.jar": {
+    "jarName": "alltheleaks-0.1.27-beta+1.21.1-neoforge.jar",
+    "modId": "alltheleaks",
+    "version": "0.1.27-beta+1.21.1-neoforge"
+  },
+  "allthemodium-2.9.3_mc_1.21.1.jar": {
+    "jarName": "allthemodium-2.9.3_mc_1.21.1.jar",
+    "modId": "allthemodium",
+    "version": "2.9.3"
+  },
+  "alltheores-3.1.7_neoforge_1.21.1.jar": {
+    "jarName": "alltheores-3.1.7_neoforge_1.21.1.jar",
+    "modId": "alltheores",
+    "version": "3.1.7"
+  },
+  "almanac-1.21.x-neoforge-1.0.2.jar": {
+    "jarName": "almanac-1.21.x-neoforge-1.0.2.jar",
+    "modId": "almanac",
+    "version": "1.0.2"
+  },
+  "almostunified-neoforge-1.21.1-1.3.0.jar": {
+    "jarName": "almostunified-neoforge-1.21.1-1.3.0.jar",
+    "modId": "almostunified",
+    "version": "1.21.1-1.3.0"
+  },
+  "alternate_current-mc1.21-1.9.0.jar": {
+    "jarName": "alternate_current-mc1.21-1.9.0.jar",
+    "modId": "alternate_current",
+    "version": "1.9.0"
+  },
+  "amendments-1.21-1.2.24-neoforge.jar": {
+    "jarName": "amendments-1.21-1.2.24-neoforge.jar",
+    "modId": "amendments",
+    "version": "1.21-1.2.24"
+  },
+  "Apotheosis-1.21.1-8.3.6.jar": {
+    "jarName": "Apotheosis-1.21.1-8.3.6.jar",
+    "modId": "apotheosis",
+    "version": "8.3.6"
+  },
+  "ApothicAttributes-1.21.1-2.9.0.jar": {
+    "jarName": "ApothicAttributes-1.21.1-2.9.0.jar",
+    "modId": "apothic_attributes",
+    "version": "2.9.0"
+  },
+  "ApothicEnchanting-1.21.1-1.4.4.jar": {
+    "jarName": "ApothicEnchanting-1.21.1-1.4.4.jar",
+    "modId": "apothic_enchanting",
+    "version": "1.4.4"
+  },
+  "ApothicSpawners-1.21.1-1.3.2.jar": {
+    "jarName": "ApothicSpawners-1.21.1-1.3.2.jar",
+    "modId": "apothic_spawners",
+    "version": "1.3.2"
+  },
+  "appleskin-neoforge-mc1.21-3.0.7.jar": {
+    "jarName": "appleskin-neoforge-mc1.21-3.0.7.jar",
+    "modId": "appleskin",
+    "version": "3.0.7+mc1.21"
+  },
+  "Applied-Mekanistics-1.6.2.jar": {
+    "jarName": "Applied-Mekanistics-1.6.2.jar",
+    "modId": "appmek",
+    "version": "1.6.2"
+  },
+  "appliede-1.0.8-beta.jar": {
+    "jarName": "appliede-1.0.8-beta.jar",
+    "modId": "appliede",
+    "version": "1.0.8-beta"
+  },
+  "appliedenergistics2-19.2.14.jar": {
+    "jarName": "appliedenergistics2-19.2.14.jar",
+    "modId": "ae2",
+    "version": "19.2.14"
+  },
+  "AppliedFlux-1.21-2.1.3-neoforge.jar": {
+    "jarName": "AppliedFlux-1.21-2.1.3-neoforge.jar",
+    "modId": "appflux",
+    "version": "1.21-2.1.3-neoforge"
+  },
+  "Aquaculture-1.21.1-2.7.14.jar": {
+    "jarName": "Aquaculture-1.21.1-2.7.14.jar",
+    "modId": "aquaculture",
+    "version": "2.7.14"
+  },
+  "architectury-13.0.8-neoforge.jar": {
+    "jarName": "architectury-13.0.8-neoforge.jar",
+    "modId": "architectury",
+    "version": "13.0.8"
+  },
+  "ars_additions-1.21.1-21.2.2.jar": {
+    "jarName": "ars_additions-1.21.1-21.2.2.jar",
+    "modId": "ars_additions",
+    "version": "1.21.1-21.2.2"
+  },
+  "ars_creo-1.21.1-5.1.0.jar": {
+    "jarName": "ars_creo-1.21.1-5.1.0.jar",
+    "modId": "ars_creo",
+    "version": "5.1.0"
+  },
+  "ars_elemancy-1.21.1-1.10.jar": {
+    "jarName": "ars_elemancy-1.21.1-1.10.jar",
+    "modId": "ars_elemancy",
+    "version": "1.10"
+  },
+  "ars_elemental-1.21.1-0.7.5.0.1.jar": {
+    "jarName": "ars_elemental-1.21.1-0.7.5.0.1.jar",
+    "modId": "ars_elemental",
+    "version": "0.7.5.0.1"
+  },
+  "ars_nouveau-1.21.1-5.10.3.jar": {
+    "jarName": "ars_nouveau-1.21.1-5.10.3.jar",
+    "modId": "ars_nouveau",
+    "version": "5.10.3"
+  },
+  "ars_ocultas-1.21.1-2.2.0.jar": {
+    "jarName": "ars_ocultas-1.21.1-2.2.0.jar",
+    "modId": "ars_ocultas",
+    "version": "2.2.0"
+  },
+  "ars_technica-1.21.1-2.3.0.jar": {
+    "jarName": "ars_technica-1.21.1-2.3.0.jar",
+    "modId": "ars_technica",
+    "version": "2.3.0"
+  },
+  "arseng-2.1.1-beta.jar": {
+    "jarName": "arseng-2.1.1-beta.jar",
+    "modId": "arseng",
+    "version": "2.1.1-beta"
+  },
+  "artifacts-neoforge-13.0.7.jar": {
+    "jarName": "artifacts-neoforge-13.0.7.jar",
+    "modId": "artifacts",
+    "version": "13.0.7"
+  },
+  "athena-neoforge-1.21-4.0.2.jar": {
+    "jarName": "athena-neoforge-1.21-4.0.2.jar",
+    "modId": "athena",
+    "version": "4.0.2"
+  },
+  "attributefix-neoforge-1.21.1-21.1.2.jar": {
+    "jarName": "attributefix-neoforge-1.21.1-21.1.2.jar",
+    "modId": "attributefix",
+    "version": "21.1.2"
+  },
+  "audrops-1.0.1.jar": {
+    "jarName": "audrops-1.0.1.jar",
+    "modId": "audrops",
+    "version": "1.0.1"
+  },
+  "authme-neoforge-9.0.1+1.21.1.jar": {
+    "jarName": "authme-neoforge-9.0.1+1.21.1.jar",
+    "modId": "authme",
+    "version": "9.0.1+1.21.1"
+  },
+  "azurelib-neo-1.21.1-3.0.27.jar": {
+    "jarName": "azurelib-neo-1.21.1-3.0.27.jar",
+    "modId": "azurelib",
+    "version": "3.0.27"
+  },
+  "backpack_allthemodium_upgrade-2.4.jar": {
+    "jarName": "backpack_allthemodium_upgrade-2.4.jar",
+    "modId": "backpack_allthemodium_upgrade",
+    "version": "2.4"
+  },
+  "BadOptimizations-2.3.0-1.21.1.jar": {
+    "jarName": "BadOptimizations-2.3.0-1.21.1.jar",
+    "modId": "badoptimizations",
+    "version": "2.3.0"
+  },
+  "badpackets-neo-0.8.2.jar": {
+    "jarName": "badpackets-neo-0.8.2.jar",
+    "modId": "badpackets",
+    "version": "0.8.2"
+  },
+  "balm-neoforge-1.21.1-21.0.49.jar": {
+    "jarName": "balm-neoforge-1.21.1-21.0.49.jar",
+    "modId": "balm",
+    "version": "21.0.49"
+  },
+  "bcc-21.1.3+mc1.21.1.jar": {
+    "jarName": "bcc-21.1.3+mc1.21.1.jar",
+    "modId": "bcc",
+    "version": "21.1.3"
+  },
+  "BetterAdvancements-NeoForge-1.21.1-0.4.3.21.jar": {
+    "jarName": "BetterAdvancements-NeoForge-1.21.1-0.4.3.21.jar",
+    "modId": "betteradvancements",
+    "version": "0.4.3.21"
+  },
+  "betterfpsdist-1.21-6.0.jar": {
+    "jarName": "betterfpsdist-1.21-6.0.jar",
+    "modId": "betterfpsdist",
+    "version": "6.0"
+  },
+  "BetterThirdPerson-neoforge-1.9.0.jar": {
+    "jarName": "BetterThirdPerson-neoforge-1.9.0.jar",
+    "modId": "betterthirdperson",
+    "version": "1.9.0"
+  },
+  "blockui-1.0.205-1.21.1.jar": {
+    "jarName": "blockui-1.0.205-1.21.1.jar",
+    "modId": "blockui",
+    "version": "1.0.205-1.21.1"
+  },
+  "bookshelf-neoforge-1.21.1-21.1.67.jar": {
+    "jarName": "bookshelf-neoforge-1.21.1-21.1.67.jar",
+    "modId": "bookshelf",
+    "version": "21.1.67"
+  },
+  "BrandonsCore-1.21.1-3.2.1.307.jar": {
+    "jarName": "BrandonsCore-1.21.1-3.2.1.307.jar",
+    "modId": "brandonscore",
+    "version": "3.2.1.307"
+  },
+  "buildinggadgets2-1.3.9.jar": {
+    "jarName": "buildinggadgets2-1.3.9.jar",
+    "modId": "buildinggadgets2",
+    "version": "1.3.9"
+  },
+  "bwncr-neoforge-1.21.1-3.20.3.jar": {
+    "jarName": "bwncr-neoforge-1.21.1-3.20.3.jar",
+    "modId": "bwncr",
+    "version": "3.20.3"
+  },
+  "cabletiers-neoforge-1.21.1-0.2.6.jar": {
+    "jarName": "cabletiers-neoforge-1.21.1-0.2.6.jar",
+    "modId": "cabletiers",
+    "version": "1.21.1-0.2.6"
+  },
+  "caelus-neoforge-7.0.1+1.21.1.jar": {
+    "jarName": "caelus-neoforge-7.0.1+1.21.1.jar",
+    "modId": "caelus",
+    "version": "7.0.1+1.21.1"
+  },
+  "capacitoradditions-1.0.1.jar": {
+    "jarName": "capacitoradditions-1.0.1.jar",
+    "modId": "capacitoradditions",
+    "version": "1.0.1"
+  },
+  "carryon-neoforge-1.21.1-2.2.2.11.jar": {
+    "jarName": "carryon-neoforge-1.21.1-2.2.2.11.jar",
+    "modId": "carryon",
+    "version": "2.2.2"
+  },
+  "charginggadgets-1.14.1.jar": {
+    "jarName": "charginggadgets-1.14.1.jar",
+    "modId": "charginggadgets",
+    "version": "1.14.1"
+  },
+  "charmofundying-neoforge-9.1.0+1.21.1.jar": {
+    "jarName": "charmofundying-neoforge-9.1.0+1.21.1.jar",
+    "modId": "charmofundying",
+    "version": "9.1.0+1.21.1"
+  },
+  "chat_heads-0.13.20-neoforge-1.21.jar": {
+    "jarName": "chat_heads-0.13.20-neoforge-1.21.jar",
+    "modId": "chat_heads",
+    "version": "0.13.20"
+  },
+  "cherishedworlds-neoforge-10.1.1+1.21.1.jar": {
+    "jarName": "cherishedworlds-neoforge-10.1.1+1.21.1.jar",
+    "modId": "cherishedworlds",
+    "version": "10.1.1+1.21.1"
+  },
+  "ChickenChunks-1.21.1-2.12.0.103.jar": {
+    "jarName": "ChickenChunks-1.21.1-2.12.0.103.jar",
+    "modId": "chickenchunks",
+    "version": "2.12.0.103"
+  },
+  "chipped-neoforge-1.21.1-4.0.2.jar": {
+    "jarName": "chipped-neoforge-1.21.1-4.0.2.jar",
+    "modId": "chipped",
+    "version": "4.0.2"
+  },
+  "chisels-and-bits-neoforge-21.1.25.jar": {
+    "jarName": "chisels-and-bits-neoforge-21.1.25.jar",
+    "modId": "chiselsandbits",
+    "version": "21.1.25"
+  },
+  "chunkloaders-1.2.8-neoforge-mc1.21.jar": {
+    "jarName": "chunkloaders-1.2.8-neoforge-mc1.21.jar",
+    "modId": "chunkloaders",
+    "version": "1.2.8"
+  },
+  "chunksending-1.21-2.8.jar": {
+    "jarName": "chunksending-1.21-2.8.jar",
+    "modId": "chunksending",
+    "version": "2.8"
+  },
+  "cleanswing-1.9.jar": {
+    "jarName": "cleanswing-1.9.jar",
+    "modId": "cleanswing",
+    "version": "1.9"
+  },
+  "clickadv-1.21-3.8.jar": {
+    "jarName": "clickadv-1.21-3.8.jar",
+    "modId": "clickadv",
+    "version": "3.8"
+  },
+  "ClickMachine-1.21.1-9.0.1.jar": {
+    "jarName": "ClickMachine-1.21.1-9.0.1.jar",
+    "modId": "clickmachine",
+    "version": "9.0.1"
+  },
+  "clientcrafting-1.21-1.8.jar": {
+    "jarName": "clientcrafting-1.21-1.8.jar",
+    "modId": "clientcrafting",
+    "version": "1.8"
+  },
+  "cloth-config-15.0.140-neoforge.jar": {
+    "jarName": "cloth-config-15.0.140-neoforge.jar",
+    "modId": "cloth_config",
+    "version": "15.0.140"
+  },
+  "Clumps-neoforge-1.21.1-19.0.0.1.jar": {
+    "jarName": "Clumps-neoforge-1.21.1-19.0.0.1.jar",
+    "modId": "clumps",
+    "version": "19.0.0.1"
+  },
+  "CodeChickenLib-1.21.1-4.6.1.524.jar": {
+    "jarName": "CodeChickenLib-1.21.1-4.6.1.524.jar",
+    "modId": "codechickenlib",
+    "version": "4.6.1.524"
+  },
+  "Cognition-v2.4.7-1.21.1.jar": {
+    "jarName": "Cognition-v2.4.7-1.21.1.jar",
+    "modId": "cognition",
+    "version": "2.4.7"
+  },
+  "collective-1.21.1-8.3.jar": {
+    "jarName": "collective-1.21.1-8.3.jar",
+    "modId": "collective",
+    "version": "8.3"
+  },
+  "colorfulhearts-neoforge-1.21.1-10.5.9.jar": {
+    "jarName": "colorfulhearts-neoforge-1.21.1-10.5.9.jar",
+    "modId": "colorfulhearts",
+    "version": "10.5.9"
+  },
+  "comforts-neoforge-9.0.4+1.21.1.jar": {
+    "jarName": "comforts-neoforge-9.0.4+1.21.1.jar",
+    "modId": "comforts",
+    "version": "9.0.4+1.21.1"
+  },
+  "commandalias-4.0.jar": {
+    "jarName": "commandalias-4.0.jar",
+    "modId": "commandalias",
+    "version": "4.0"
+  },
+  "common-networking-neoforge-1.0.20-1.21.1.jar": {
+    "jarName": "common-networking-neoforge-1.0.20-1.21.1.jar",
+    "modId": "commonnetworking",
+    "version": "1.0.20-1.21.1"
+  },
+  "commoncapabilities-1.21.1-neoforge-2.9.11.jar": {
+    "jarName": "commoncapabilities-1.21.1-neoforge-2.9.11.jar",
+    "modId": "commoncapabilities",
+    "version": "2.9.11"
+  },
+  "compactmachines-neoforge-7.0.22.jar": {
+    "jarName": "compactmachines-neoforge-7.0.22.jar",
+    "modId": "compactmachines",
+    "version": "7.0.22"
+  },
+  "configured-neoforge-1.21.1-2.6.0.jar": {
+    "jarName": "configured-neoforge-1.21.1-2.6.0.jar",
+    "modId": "configured",
+    "version": "2.6.0"
+  },
+  "connectivity-1.21.1-7.1.jar": {
+    "jarName": "connectivity-1.21.1-7.1.jar",
+    "modId": "connectivity",
+    "version": "7.1"
+  },
+  "connector-2.0.0-beta.8+1.21.1-full.jar": {
+    "jarName": "connector-2.0.0-beta.8+1.21.1-full.jar"
+  },
+  "continuity-3.0.0+1.21.neoforge.jar": {
+    "jarName": "continuity-3.0.0+1.21.neoforge.jar",
+    "modId": "continuity",
+    "version": "3.0.0+1.21.neoforge"
+  },
+  "Controlling-neoforge-1.21.1-19.0.5.jar": {
+    "jarName": "Controlling-neoforge-1.21.1-19.0.5.jar",
+    "modId": "controlling",
+    "version": "19.0.5"
+  },
+  "cookingforblockheads-neoforge-1.21.1-21.1.16.jar": {
+    "jarName": "cookingforblockheads-neoforge-1.21.1-21.1.16.jar",
+    "modId": "cookingforblockheads",
+    "version": "21.1.16"
+  },
+  "Corgilib-NeoForge-1.21.1-5.0.0.7.jar": {
+    "jarName": "Corgilib-NeoForge-1.21.1-5.0.0.7.jar",
+    "modId": "corgilib",
+    "version": "5.0.0.7"
+  },
+  "coroutil-neoforge-1.21.0-1.3.8.jar": {
+    "jarName": "coroutil-neoforge-1.21.0-1.3.8.jar",
+    "modId": "coroutil",
+    "version": "1.21.0-1.3.8"
+  },
+  "corpse-neoforge-1.21.1-1.1.10.jar": {
+    "jarName": "corpse-neoforge-1.21.1-1.1.10.jar",
+    "modId": "corpse",
+    "version": "1.21.1-1.1.10"
+  },
+  "cosmeticarmorreworked-1.21.1-v1-neoforge.jar": {
+    "jarName": "cosmeticarmorreworked-1.21.1-v1-neoforge.jar",
+    "modId": "cosmeticarmorreworked",
+    "version": "1.21.1-v1-neoforge"
+  },
+  "crafting_on_a_stick-1.21.0.2.jar": {
+    "jarName": "crafting_on_a_stick-1.21.0.2.jar",
+    "modId": "crafting_on_a_stick",
+    "version": "1.21.0.2"
+  },
+  "craftingrecipeexporter-1.21.1-NeoForge-1.0.0.jar": {
+    "jarName": "craftingrecipeexporter-1.21.1-NeoForge-1.0.0.jar",
+    "modId": "craftingrecipeexporter",
+    "version": "1.0.0"
+  },
+  "craftingtweaks-neoforge-1.21.1-21.1.6.jar": {
+    "jarName": "craftingtweaks-neoforge-1.21.1-21.1.6.jar",
+    "modId": "craftingtweaks",
+    "version": "21.1.6"
+  },
+  "CraftTweaker-neoforge-1.21.1-21.0.27.jar": {
+    "jarName": "CraftTweaker-neoforge-1.21.1-21.0.27.jar",
+    "modId": "crafttweaker",
+    "version": "21.0.27"
+  },
+  "CrashAssistant-neoforge-1.20.6-1.21.4-1.9.15.jar": {
+    "jarName": "CrashAssistant-neoforge-1.20.6-1.21.4-1.9.15.jar",
+    "modId": "crash_assistant",
+    "version": "1.9.15"
+  },
+  "create-1.21.1-6.0.6.jar": {
+    "jarName": "create-1.21.1-6.0.6.jar",
+    "modId": "create",
+    "version": "6.0.6"
+  },
+  "create-otbwg-compat-1.0.jar": {
+    "jarName": "create-otbwg-compat-1.0.jar",
+    "modId": "create_otbwg_compat"
+  },
+  "create_hypertube-0.2.5-NEOFORGE.jar": {
+    "jarName": "create_hypertube-0.2.5-NEOFORGE.jar",
+    "modId": "create_hypertube",
+    "version": "0.2.5"
+  },
+  "createaddition-1.5.1.jar": {
+    "jarName": "createaddition-1.5.1.jar",
+    "modId": "createaddition",
+    "version": "1.5.1"
+  },
+  "createoreexcavation-1.21-1.6.4.jar": {
+    "jarName": "createoreexcavation-1.21-1.6.4.jar",
+    "modId": "createoreexcavation"
+  },
+  "createoritechcompat-1.20.1-1.0.jar": {
+    "jarName": "createoritechcompat-1.20.1-1.0.jar",
+    "modId": "createoritechcompat",
+    "version": "1.0"
+  },
+  "CreativeCore_NEOFORGE_v2.13.7_mc1.21.1.jar": {
+    "jarName": "CreativeCore_NEOFORGE_v2.13.7_mc1.21.1.jar",
+    "modId": "creativecore",
+    "version": "2.13.7"
+  },
+  "CreeperOverhaul-neoforge-1.21.1-4.0.6.jar": {
+    "jarName": "CreeperOverhaul-neoforge-1.21.1-4.0.6.jar",
+    "modId": "creeperoverhaul",
+    "version": "4.0.6"
+  },
+  "cristellib-neoforge-1.2.8.jar": {
+    "jarName": "cristellib-neoforge-1.2.8.jar",
+    "modId": "cristellib",
+    "version": "1.2.8"
+  },
+  "CTM-1.21-1.2.1+3.jar": {
+    "jarName": "CTM-1.21-1.2.1+3.jar",
+    "modId": "ctm",
+    "version": "1.21-1.2.1+3"
+  },
+  "Cucumber-1.21.1-8.0.14.jar": {
+    "jarName": "Cucumber-1.21.1-8.0.14.jar",
+    "modId": "cucumber",
+    "version": "8.0.14"
+  },
+  "cupboard-1.21-2.9.jar": {
+    "jarName": "cupboard-1.21-2.9.jar",
+    "modId": "cupboard",
+    "version": "2.9"
+  },
+  "curios-neoforge-9.0.15+1.21.1.jar": {
+    "jarName": "curios-neoforge-9.0.15+1.21.1.jar",
+    "modId": "curios",
+    "version": "9.0.15+1.21.1"
+  },
+  "curios-neoforge-9.5.1+1.21.1.jar": {
+    "jarName": "curios-neoforge-9.5.1+1.21.1.jar",
+    "modId": "curios",
+    "version": "9.5.1+1.21.1"
+  },
+  "cyclopscore-1.21.1-neoforge-1.26.2.jar": {
+    "jarName": "cyclopscore-1.21.1-neoforge-1.26.2.jar",
+    "modId": "cyclopscore",
+    "version": "1.26.2"
+  },
+  "darkmodeeverywhere-1.21-1.3.5.jar": {
+    "jarName": "darkmodeeverywhere-1.21-1.3.5.jar",
+    "modId": "darkmodeeverywhere",
+    "version": "1.21-1.3.5"
+  },
+  "deeperdarker-neoforge-1.21.1-1.3.5.jar": {
+    "jarName": "deeperdarker-neoforge-1.21.1-1.3.5.jar",
+    "modId": "deeperdarker",
+    "version": "1.3.5"
+  },
+  "defaultoptions-neoforge-1.21.1-21.1.4.jar": {
+    "jarName": "defaultoptions-neoforge-1.21.1-21.1.4.jar",
+    "modId": "defaultoptions",
+    "version": "21.1.4"
+  },
+  "deimos-1.21.1-neoforge-2.2.jar": {
+    "jarName": "deimos-1.21.1-neoforge-2.2.jar",
+    "modId": "deimos",
+    "version": "2.2"
+  },
+  "DimStorage-1.21-9.0.2.jar": {
+    "jarName": "DimStorage-1.21-9.0.2.jar",
+    "modId": "dimstorage",
+    "version": "9.0.2"
+  },
+  "Ding-1.21-NeoForge-1.5.0.jar": {
+    "jarName": "Ding-1.21-NeoForge-1.5.0.jar",
+    "modId": "ding",
+    "version": "1.5.0"
+  },
+  "disenchanting_table-merged-1.21.1-5.0.2.jar": {
+    "jarName": "disenchanting_table-merged-1.21.1-5.0.2.jar",
+    "modId": "disenchanting_table",
+    "version": "5.0.2"
+  },
+  "domum-ornamentum-1.0.221-snapshot-main.jar": {
+    "jarName": "domum-ornamentum-1.0.221-snapshot-main.jar",
+    "modId": "domum_ornamentum",
+    "version": "1.0.221-snapshot"
+  },
+  "Draconic-Evolution-1.21.1-3.1.3.625.jar": {
+    "jarName": "Draconic-Evolution-1.21.1-3.1.3.625.jar",
+    "modId": "draconicevolution",
+    "version": "3.1.3.625"
+  },
+  "dummmmmmy-1.21-2.0.9-neoforge.jar": {
+    "jarName": "dummmmmmy-1.21-2.0.9-neoforge.jar",
+    "modId": "dummmmmmy",
+    "version": "1.21-2.0.9"
+  },
+  "DungeonCrawl-NeoForge-1.21-2.3.15.jar": {
+    "jarName": "DungeonCrawl-NeoForge-1.21-2.3.15.jar",
+    "modId": "dungeoncrawl",
+    "version": "2.3.15"
+  },
+  "DungeonsArise-1.21.x-2.1.64-release.jar": {
+    "jarName": "DungeonsArise-1.21.x-2.1.64-release.jar",
+    "modId": "dungeons_arise",
+    "version": "2.1.64"
+  },
+  "DungeonsAriseSevenSeas-1.21.x-1.0.3.2-neoforge.jar": {
+    "jarName": "DungeonsAriseSevenSeas-1.21.x-1.0.3.2-neoforge.jar",
+    "modId": "dungeons_arise_seven_seas",
+    "version": "1.0.3.2"
+  },
+  "dynamic-fps-3.9.5+minecraft-1.21.0-neoforge.jar": {
+    "jarName": "dynamic-fps-3.9.5+minecraft-1.21.0-neoforge.jar",
+    "modId": "dynamic_fps",
+    "version": "3.9.5"
+  },
+  "e4mc_minecraft-neoforge-5.4.1.jar": {
+    "jarName": "e4mc_minecraft-neoforge-5.4.1.jar",
+    "modId": "e4mc_minecraft",
+    "version": "5.4.1"
+  },
+  "easy-villagers-neoforge-1.21.1-1.1.23.jar": {
+    "jarName": "easy-villagers-neoforge-1.21.1-1.1.23.jar",
+    "modId": "easy_villagers",
+    "version": "1.21.1-1.1.23"
+  },
+  "EdivadLib-1.21-3.0.0.jar": {
+    "jarName": "EdivadLib-1.21-3.0.0.jar",
+    "modId": "edivadlib",
+    "version": "3.0.0"
+  },
+  "elevatorid-neoforge-1.21.1-1.11.4.jar": {
+    "jarName": "elevatorid-neoforge-1.21.1-1.11.4.jar",
+    "modId": "elevatorid",
+    "version": "1.21.1-1.11.4"
+  },
+  "elytraslot-neoforge-9.0.2+1.21.1.jar": {
+    "jarName": "elytraslot-neoforge-9.0.2+1.21.1.jar",
+    "modId": "elytraslot",
+    "version": "9.0.2+1.21.1"
+  },
+  "enchdesc-neoforge-1.21.1-21.1.7.jar": {
+    "jarName": "enchdesc-neoforge-1.21.1-21.1.7.jar",
+    "modId": "enchdesc",
+    "version": "21.1.7"
+  },
+  "enderdrives-neoforge-1.21.1-1.4.3.jar": {
+    "jarName": "enderdrives-neoforge-1.21.1-1.4.3.jar",
+    "modId": "enderdrives",
+    "version": "1.4.3"
+  },
+  "enderio-7.1.8-alpha.jar": {
+    "jarName": "enderio-7.1.8-alpha.jar",
+    "modId": "enderio",
+    "version": "7.1.8-alpha"
+  },
+  "endermanoverhaul-neoforge-1.21.1-2.0.2.jar": {
+    "jarName": "endermanoverhaul-neoforge-1.21.1-2.0.2.jar",
+    "modId": "endermanoverhaul",
+    "version": "2.0.2"
+  },
+  "EnderStorage-1.21.1-2.13.0.191.jar": {
+    "jarName": "EnderStorage-1.21.1-2.13.0.191.jar",
+    "modId": "enderstorage",
+    "version": "2.13.0.191"
+  },
+  "entangled-1.3.20-neoforge-mc1.21.jar": {
+    "jarName": "entangled-1.3.20-neoforge-mc1.21.jar",
+    "modId": "entangled",
+    "version": "1.3.20"
+  },
+  "entity_model_features_neoforge_1.21.1-2.4.1.jar": {
+    "jarName": "entity_model_features_neoforge_1.21.1-2.4.1.jar",
+    "modId": "entity_model_features",
+    "version": "2.4.1"
+  },
+  "entity_texture_features_neoforge_1.21.1-6.2.9.jar": {
+    "jarName": "entity_texture_features_neoforge_1.21.1-6.2.9.jar",
+    "modId": "entity_texture_features",
+    "version": "6.2.9"
+  },
+  "entityculling-neoforge-1.8.2-mc1.21.jar": {
+    "jarName": "entityculling-neoforge-1.8.2-mc1.21.jar",
+    "modId": "entityculling",
+    "version": "1.8.2"
+  },
+  "eternalstarlight-0.5.1+1.21.1+neoforge.jar": {
+    "jarName": "eternalstarlight-0.5.1+1.21.1+neoforge.jar",
+    "modId": "eternal_starlight",
+    "version": "0.5.1+1.21.1+neoforge"
+  },
+  "EuphoriaPatcher-1.6.5-r5.5.1-neoforge.jar": {
+    "jarName": "EuphoriaPatcher-1.6.5-r5.5.1-neoforge.jar",
+    "modId": "euphoria_patcher",
+    "version": "1.6.5-r5.5.1-neoforge"
+  },
+  "evilcraft-1.21.1-neoforge-1.2.77.jar": {
+    "jarName": "evilcraft-1.21.1-neoforge-1.2.77.jar",
+    "modId": "evilcraft",
+    "version": "1.2.77"
+  },
+  "experiencelib-1.21.1-1.1.1.jar": {
+    "jarName": "experiencelib-1.21.1-1.1.1.jar",
+    "modId": "experiencelib",
+    "version": "1.1.1"
+  },
+  "ExplorersCompass-1.21.1-3.0.3-neoforge.jar": {
+    "jarName": "ExplorersCompass-1.21.1-3.0.3-neoforge.jar",
+    "modId": "explorerscompass",
+    "version": "1.21.1-3.0.3-neoforge"
+  },
+  "Explorify v1.6.2 f10-48.jar": {
+    "jarName": "Explorify v1.6.2 f10-48.jar",
+    "modId": "explorify",
+    "version": "1.6.2"
+  },
+  "exposure-neoforge-1.21.1-1.9.10.jar": {
+    "jarName": "exposure-neoforge-1.21.1-1.9.10.jar",
+    "modId": "exposure",
+    "version": "1.9.10"
+  },
+  "exposure_catalog-neoforge-1.1.1.jar": {
+    "jarName": "exposure_catalog-neoforge-1.1.1.jar",
+    "modId": "exposure_catalog",
+    "version": "1.1.1"
+  },
+  "exposure_expanded-neoforge-1.0.0.jar": {
+    "jarName": "exposure_expanded-neoforge-1.0.0.jar",
+    "modId": "exposure_expanded",
+    "version": "1.0.0"
+  },
+  "exposure_polaroid-neoforge-1.21.1-1.1.2.jar": {
+    "jarName": "exposure_polaroid-neoforge-1.21.1-1.1.2.jar",
+    "modId": "exposure_polaroid",
+    "version": "1.1.2"
+  },
+  "extended-industrialization-1.15.0-1.21.1.jar": {
+    "jarName": "extended-industrialization-1.15.0-1.21.1.jar",
+    "modId": "extended_industrialization",
+    "version": "1.15.0-1.21.1"
+  },
+  "ExtendedAE-1.21-2.2.18-neoforge.jar": {
+    "jarName": "ExtendedAE-1.21-2.2.18-neoforge.jar",
+    "modId": "extendedae",
+    "version": "1.21-2.2.18-neoforge"
+  },
+  "ExtendedCrafting-1.21.1-7.0.6.jar": {
+    "jarName": "ExtendedCrafting-1.21.1-7.0.6.jar",
+    "modId": "extendedcrafting",
+    "version": "7.0.6"
+  },
+  "ExtraDisks-1.21.1-4.0.13.jar": {
+    "jarName": "ExtraDisks-1.21.1-4.0.13.jar",
+    "modId": "extradisks",
+    "version": "1.21.1-4.0.13"
+  },
+  "ExtraStorage-1.21.1-5.0.4.jar": {
+    "jarName": "ExtraStorage-1.21.1-5.0.4.jar",
+    "modId": "extrastorage",
+    "version": "5.0.4"
+  },
+  "ExtremeReactors2-1.21.1-2.4.24.jar": {
+    "jarName": "ExtremeReactors2-1.21.1-2.4.24.jar",
+    "modId": "bigreactors",
+    "version": "1.21.1-2.4.24"
+  },
+  "ExtremeReactors2-CreateCompat-1.21.1-1.0.4.jar": {
+    "jarName": "ExtremeReactors2-CreateCompat-1.21.1-1.0.4.jar",
+    "modId": "er2create",
+    "version": "1.21.1-1.0.4"
+  },
+  "ExtremeSoundMuffler-3.51_NeoForge-1.21.jar": {
+    "jarName": "ExtremeSoundMuffler-3.51_NeoForge-1.21.jar",
+    "modId": "extremesoundmuffler",
+    "version": "3.51"
+  },
+  "FarmersDelight-1.21.1-1.2.8.jar": {
+    "jarName": "FarmersDelight-1.21.1-1.2.8.jar",
+    "modId": "farmersdelight",
+    "version": "1.2.8"
+  },
+  "farmingforblockheads-neoforge-1.21.1-21.1.8.jar": {
+    "jarName": "farmingforblockheads-neoforge-1.21.1-21.1.8.jar",
+    "modId": "farmingforblockheads",
+    "version": "21.1.8"
+  },
+  "farsight-1.21-3.8.jar": {
+    "jarName": "farsight-1.21-3.8.jar",
+    "modId": "farsight_view",
+    "version": "3.8"
+  },
+  "fast-ip-ping-v1.0.7-mc1.21.1-neoforge.jar": {
+    "jarName": "fast-ip-ping-v1.0.7-mc1.21.1-neoforge.jar",
+    "modId": "fastipping",
+    "version": "1.0.7"
+  },
+  "FastFurnace-1.21.1-9.0.1.jar": {
+    "jarName": "FastFurnace-1.21.1-9.0.1.jar",
+    "modId": "fastfurnace",
+    "version": "9.0.1"
+  },
+  "fastleafdecay-35.jar": {
+    "jarName": "fastleafdecay-35.jar",
+    "modId": "fastleafdecay",
+    "version": "35"
+  },
+  "fastpaintings-1.21-1.3.0-neoforge.jar": {
+    "jarName": "fastpaintings-1.21-1.3.0-neoforge.jar",
+    "modId": "fastpaintings",
+    "version": "1.21-1.3.0"
+  },
+  "FastWorkbench-1.21.1-9.1.3.jar": {
+    "jarName": "FastWorkbench-1.21.1-9.1.3.jar",
+    "modId": "fastbench",
+    "version": "9.1.3"
+  },
+  "ferritecore-7.0.2-neoforge.jar": {
+    "jarName": "ferritecore-7.0.2-neoforge.jar",
+    "modId": "ferritecore",
+    "version": "7.0.2"
+  },
+  "fissionrecipe-3.0.7-1.21.1.jar": {
+    "jarName": "fissionrecipe-3.0.7-1.21.1.jar",
+    "modId": "fissionrecipe",
+    "version": "3.0.7"
+  },
+  "FluxNetworks-1.21.1-8.0.0.jar": {
+    "jarName": "FluxNetworks-1.21.1-8.0.0.jar",
+    "modId": "fluxnetworks",
+    "version": "8.0.0"
+  },
+  "forbidden_arcanus-2.6.1.jar": {
+    "jarName": "forbidden_arcanus-2.6.1.jar",
+    "modId": "forbidden_arcanus",
+    "version": "2.6.1"
+  },
+  "ForgeEndertech-1.21.1-12.1.0.0-NeoForge-build.0408.jar": {
+    "jarName": "ForgeEndertech-1.21.1-12.1.0.0-NeoForge-build.0408.jar",
+    "modId": "forgeendertech",
+    "version": "12.1.0.0"
+  },
+  "FramedBlocks-10.4.0.jar": {
+    "jarName": "FramedBlocks-10.4.0.jar",
+    "modId": "framedblocks",
+    "version": "10.4.0"
+  },
+  "framework-neoforge-1.21.1-0.9.6.jar": {
+    "jarName": "framework-neoforge-1.21.1-0.9.6.jar",
+    "modId": "framework",
+    "version": "0.9.6"
+  },
+  "ftb-backups-3-21.1.3.jar": {
+    "jarName": "ftb-backups-3-21.1.3.jar",
+    "modId": "ftbbackups3",
+    "version": "21.1.3"
+  },
+  "ftb-chunks-neoforge-2101.1.9.jar": {
+    "jarName": "ftb-chunks-neoforge-2101.1.9.jar",
+    "modId": "ftbchunks",
+    "version": "2101.1.9"
+  },
+  "ftb-essentials-neoforge-2101.1.6.jar": {
+    "jarName": "ftb-essentials-neoforge-2101.1.6.jar",
+    "modId": "ftbessentials",
+    "version": "2101.1.6"
+  },
+  "ftb-filter-system-neoforge-21.1.2.jar": {
+    "jarName": "ftb-filter-system-neoforge-21.1.2.jar",
+    "modId": "ftbfiltersystem",
+    "version": "21.1.2"
+  },
+  "ftb-library-neoforge-2101.1.19.jar": {
+    "jarName": "ftb-library-neoforge-2101.1.19.jar",
+    "modId": "ftblibrary",
+    "version": "2101.1.19"
+  },
+  "ftb-quests-neoforge-2101.1.14.jar": {
+    "jarName": "ftb-quests-neoforge-2101.1.14.jar",
+    "modId": "ftbquests",
+    "version": "2101.1.14"
+  },
+  "ftb-ranks-neoforge-2101.1.3.jar": {
+    "jarName": "ftb-ranks-neoforge-2101.1.3.jar",
+    "modId": "ftbranks",
+    "version": "2101.1.3"
+  },
+  "ftb-teams-neoforge-2101.1.2.jar": {
+    "jarName": "ftb-teams-neoforge-2101.1.2.jar",
+    "modId": "ftbteams",
+    "version": "2101.1.2"
+  },
+  "ftb-ultimine-neoforge-2101.1.7.jar": {
+    "jarName": "ftb-ultimine-neoforge-2101.1.7.jar",
+    "modId": "ftbultimine",
+    "version": "2101.1.7"
+  },
+  "ftb-xmod-compat-neoforge-21.1.4.jar": {
+    "jarName": "ftb-xmod-compat-neoforge-21.1.4.jar",
+    "modId": "ftbxmodcompat",
+    "version": "21.1.4"
+  },
+  "functionalstorage-1.21.1-1.4.3.jar": {
+    "jarName": "functionalstorage-1.21.1-1.4.3.jar",
+    "modId": "functionalstorage",
+    "version": "1.21.1-1.4.3"
+  },
+  "fusion-1.2.10-neoforge-mc1.21.jar": {
+    "jarName": "fusion-1.2.10-neoforge-mc1.21.jar",
+    "modId": "fusion",
+    "version": "1.2.10"
+  },
+  "fzzy_config-0.7.2+1.21+neoforge.jar": {
+    "jarName": "fzzy_config-0.7.2+1.21+neoforge.jar",
+    "modId": "fzzy_config",
+    "version": "0.7.2+1.21+neoforge"
+  },
+  "GatewaysToEternity-1.21.1-5.0.4.jar": {
+    "jarName": "GatewaysToEternity-1.21.1-5.0.4.jar",
+    "modId": "gateways",
+    "version": "5.0.4"
+  },
+  "geckolib-neoforge-1.21.1-4.7.6.jar": {
+    "jarName": "geckolib-neoforge-1.21.1-4.7.6.jar",
+    "modId": "geckolib",
+    "version": "4.7.6"
+  },
+  "Geophilic v3.4.2 f15-80.mod.jar": {
+    "jarName": "Geophilic v3.4.2 f15-80.mod.jar",
+    "modId": "geophilic",
+    "version": "3.4.2"
+  },
+  "GlitchCore-neoforge-1.21.1-2.1.0.0.jar": {
+    "jarName": "GlitchCore-neoforge-1.21.1-2.1.0.0.jar",
+    "modId": "glitchcore",
+    "version": "2.1.0.0"
+  },
+  "Glodium-1.21-2.2-neoforge.jar": {
+    "jarName": "Glodium-1.21-2.2-neoforge.jar",
+    "modId": "glodium",
+    "version": "1.21-2.2-neoforge"
+  },
+  "goblintraders-neoforge-1.21.1-1.11.2.jar": {
+    "jarName": "goblintraders-neoforge-1.21.1-1.11.2.jar",
+    "modId": "goblintraders",
+    "version": "1.11.2"
+  },
+  "gpumemleakfix-1.21-1.8.jar": {
+    "jarName": "gpumemleakfix-1.21-1.8.jar",
+    "modId": "gpumemleakfix",
+    "version": "1.8"
+  },
+  "guideme-21.1.14.jar": {
+    "jarName": "guideme-21.1.14.jar",
+    "modId": "guideme",
+    "version": "21.1.14"
+  },
+  "HammerLib-1.21-21.0.14.jar": {
+    "jarName": "HammerLib-1.21-21.0.14.jar",
+    "modId": "hammerlib",
+    "version": "21.0.14"
+  },
+  "handcrafted-neoforge-1.21.1-4.0.3.jar": {
+    "jarName": "handcrafted-neoforge-1.21.1-4.0.3.jar",
+    "modId": "handcrafted",
+    "version": "4.0.3"
+  },
+  "hexerei-0.5.0.3.jar": {
+    "jarName": "hexerei-0.5.0.3.jar",
+    "modId": "hexerei",
+    "version": "0.5"
+  },
+  "HostileNeuralNetworks-1.21.1-6.3.0.jar": {
+    "jarName": "HostileNeuralNetworks-1.21.1-6.3.0.jar",
+    "modId": "hostilenetworks",
+    "version": "6.3.0"
+  },
+  "Icarus-NeoForge-4.5.1.jar": {
+    "jarName": "Icarus-NeoForge-4.5.1.jar",
+    "modId": "icarus",
+    "version": "4.5.1"
+  },
+  "Iceberg-1.21.1-neoforge-1.3.2.jar": {
+    "jarName": "Iceberg-1.21.1-neoforge-1.3.2.jar",
+    "modId": "iceberg",
+    "version": "1.3.2"
+  },
+  "iChunUtil-1.21-NeoForge-1.0.3.jar": {
+    "jarName": "iChunUtil-1.21-NeoForge-1.0.3.jar",
+    "modId": "ichunutil",
+    "version": "1.0.3"
+  },
+  "ImmediatelyFast-NeoForge-1.6.6+1.21.1.jar": {
+    "jarName": "ImmediatelyFast-NeoForge-1.6.6+1.21.1.jar",
+    "modId": "immediatelyfast",
+    "version": "1.6.6+1.21.1"
+  },
+  "immersive_aircraft-1.3.3+1.21.1-neoforge.jar": {
+    "jarName": "immersive_aircraft-1.3.3+1.21.1-neoforge.jar",
+    "modId": "immersive_aircraft",
+    "version": "1.3.3+1.21.1"
+  },
+  "ImmersiveEngineering-1.21.1-12.4.2-194.jar": {
+    "jarName": "ImmersiveEngineering-1.21.1-12.4.2-194.jar",
+    "modId": "immersiveengineering",
+    "version": "12.4.2-194"
+  },
+  "incontrol-1.21-10.1.3.jar": {
+    "jarName": "incontrol-1.21-10.1.3.jar",
+    "modId": "incontrol",
+    "version": "1.21-10.1.3"
+  },
+  "industrial-foregoing-souls-1.21.1-1.10.4.jar": {
+    "jarName": "industrial-foregoing-souls-1.21.1-1.10.4.jar",
+    "modId": "industrialforegoingsouls",
+    "version": "1.10.4"
+  },
+  "industrialforegoing-1.21-3.6.29.jar": {
+    "jarName": "industrialforegoing-1.21-3.6.29.jar",
+    "modId": "industrialforegoing",
+    "version": "1.21-3.6.29"
+  },
+  "industrialization_overdrive-1.10.1+1.21.1.jar": {
+    "jarName": "industrialization_overdrive-1.10.1+1.21.1.jar",
+    "modId": "industrialization_overdrive",
+    "version": "1.10.1+1.21.1"
+  },
+  "integratedcrafting-1.21.1-neoforge-1.2.3.jar": {
+    "jarName": "integratedcrafting-1.21.1-neoforge-1.2.3.jar",
+    "modId": "integratedcrafting",
+    "version": "1.2.3"
+  },
+  "integrateddynamics-1.21.1-neoforge-1.27.9.jar": {
+    "jarName": "integrateddynamics-1.21.1-neoforge-1.27.9.jar",
+    "modId": "integrateddynamics",
+    "version": "1.27.9"
+  },
+  "integratedscripting-1.21.1-neoforge-1.0.18.jar": {
+    "jarName": "integratedscripting-1.21.1-neoforge-1.0.18.jar",
+    "modId": "integratedscripting",
+    "version": "1.0.18"
+  },
+  "integratedterminals-1.21.1-neoforge-1.6.14.jar": {
+    "jarName": "integratedterminals-1.21.1-neoforge-1.6.14.jar",
+    "modId": "integratedterminals",
+    "version": "1.6.14"
+  },
+  "integratedtunnels-1.21.1-neoforge-1.8.44.jar": {
+    "jarName": "integratedtunnels-1.21.1-neoforge-1.8.44.jar",
+    "modId": "integratedtunnels",
+    "version": "1.8.44"
+  },
+  "interdimensionalwirelesstransmitter-neoforge-1.21.1-0.1.5.jar": {
+    "jarName": "interdimensionalwirelesstransmitter-neoforge-1.21.1-0.1.5.jar",
+    "modId": "interdimensionalwirelesstransmitter",
+    "version": "1.21.1-0.1.5"
+  },
+  "inventorysorter-1.21-24.0.20.jar": {
+    "jarName": "inventorysorter-1.21-24.0.20.jar",
+    "modId": "inventorysorter",
+    "version": "24.0.20"
+  },
+  "iris-flywheel-compat-NeoForge-2.0.4.jar": {
+    "jarName": "iris-flywheel-compat-NeoForge-2.0.4.jar",
+    "modId": "irisflw",
+    "version": "2.0.4"
+  },
+  "iris-neoforge-1.8.12+mc1.21.1.jar": {
+    "jarName": "iris-neoforge-1.8.12+mc1.21.1.jar",
+    "modId": "iris",
+    "version": "1.8.12-snapshot+mc1.21.1-local"
+  },
+  "ironfurnaces-neoforge-1.21.1-4.2.6.jar": {
+    "jarName": "ironfurnaces-neoforge-1.21.1-4.2.6.jar",
+    "modId": "ironfurnaces",
+    "version": "4.2.6"
+  },
+  "IronJetpacks-1.21.1-8.0.10.jar": {
+    "jarName": "IronJetpacks-1.21.1-8.0.10.jar",
+    "modId": "ironjetpacks",
+    "version": "8.0.10"
+  },
+  "irons_apothic-1.5.1.jar": {
+    "jarName": "irons_apothic-1.5.1.jar",
+    "modId": "irons_apothic",
+    "version": "1.5.1"
+  },
+  "irons_spellbooks-1.21.1-3.14.2.jar": {
+    "jarName": "irons_spellbooks-1.21.1-3.14.2.jar",
+    "modId": "irons_spellbooks",
+    "version": "1.21.1-3.14.2"
+  },
+  "irons_spells_js-4.0.2.jar": {
+    "jarName": "irons_spells_js-4.0.2.jar",
+    "modId": "irons_spells_js",
+    "version": "4.0.2"
+  },
+  "Item-Obliterator-NeoForge-MC1.21.1-2.3.0.jar": {
+    "jarName": "Item-Obliterator-NeoForge-MC1.21.1-2.3.0.jar",
+    "modId": "item_obliterator",
+    "version": "2.3.0"
+  },
+  "Jade-1.21.1-NeoForge-15.10.3.jar": {
+    "jarName": "Jade-1.21.1-NeoForge-15.10.3.jar",
+    "modId": "jade",
+    "version": "15.10.3+neoforge"
+  },
+  "JadeAddons-1.21.1-NeoForge-6.1.0.jar": {
+    "jarName": "JadeAddons-1.21.1-NeoForge-6.1.0.jar",
+    "modId": "jadeaddons",
+    "version": "6.1.0+neoforge"
+  },
+  "jamlib-neoforge-1.3.5+1.21.1.jar": {
+    "jarName": "jamlib-neoforge-1.3.5+1.21.1.jar",
+    "modId": "jamlib",
+    "version": "1.3.5+1.21.1"
+  },
+  "jei-1.21.1-neoforge-19.21.2.313.jar": {
+    "jarName": "jei-1.21.1-neoforge-19.21.2.313.jar",
+    "modId": "jei",
+    "version": "19.21.2.313"
+  },
+  "jeimultiblocks-1.21.1-1.0.4.jar": {
+    "jarName": "jeimultiblocks-1.21.1-1.0.4.jar",
+    "modId": "jeimultiblocks",
+    "version": "1.0.4"
+  },
+  "journeymap-neoforge-1.21.1-6.0.0-beta.52.jar": {
+    "jarName": "journeymap-neoforge-1.21.1-6.0.0-beta.52.jar",
+    "modId": "journeymap",
+    "version": "1.21.1-6.0.0-beta.52"
+  },
+  "jrftl-1.21-neoforge-1.8.0.jar": {
+    "jarName": "jrftl-1.21-neoforge-1.8.0.jar",
+    "modId": "jrftl",
+    "version": "1.8.0"
+  },
+  "justdirethings-1.5.5.jar": {
+    "jarName": "justdirethings-1.5.5.jar",
+    "modId": "justdirethings",
+    "version": "1.5.5"
+  },
+  "JustEnoughMekanismMultiblocks-1.21.1-7.7.jar": {
+    "jarName": "JustEnoughMekanismMultiblocks-1.21.1-7.7.jar",
+    "modId": "jei_mekanism_multiblocks",
+    "version": "7.7"
+  },
+  "JustEnoughProfessions-neoforge-1.21.1-4.0.4.jar": {
+    "jarName": "JustEnoughProfessions-neoforge-1.21.1-4.0.4.jar",
+    "modId": "justenoughprofessions",
+    "version": "4.0.4"
+  },
+  "JustEnoughResources-NeoForge-1.21.1-1.6.0.17.jar": {
+    "jarName": "JustEnoughResources-NeoForge-1.21.1-1.6.0.17.jar",
+    "modId": "jeresources",
+    "version": "1.6.0.17"
+  },
+  "justzoom_neoforge_2.1.0_MC_1.21.1.jar": {
+    "jarName": "justzoom_neoforge_2.1.0_MC_1.21.1.jar",
+    "modId": "justzoom",
+    "version": "2.1.0"
+  },
+  "Kiwi-1.21.1-NeoForge-15.6.1.jar": {
+    "jarName": "Kiwi-1.21.1-NeoForge-15.6.1.jar",
+    "modId": "kiwi",
+    "version": "15.6.1+neoforge"
+  },
+  "konkrete_neoforge_1.9.9_MC_1.21.jar": {
+    "jarName": "konkrete_neoforge_1.9.9_MC_1.21.jar",
+    "modId": "konkrete",
+    "version": "1.9.9"
+  },
+  "kotlinforforge-5.9.0-all.jar": {
+    "jarName": "kotlinforforge-5.9.0-all.jar"
+  },
+  "KubeJS Roots-1.0.0.jar": {
+    "jarName": "KubeJS Roots-1.0.0.jar",
+    "modId": "kubejs_roots",
+    "version": "1.0.0"
+  },
+  "kubejs-mekanism-neoforge-2101.1.6-build.6.jar": {
+    "jarName": "kubejs-mekanism-neoforge-2101.1.6-build.6.jar",
+    "modId": "kubejs_mekanism",
+    "version": "2101.1.6-build.6"
+  },
+  "kubejs-neoforge-2101.7.1-build.181.jar": {
+    "jarName": "kubejs-neoforge-2101.7.1-build.181.jar",
+    "modId": "kubejs",
+    "version": "2101.7.1-build.181"
+  },
+  "kubejs_actuallyadditions-neoforge-1.21.1-0.2.2.jar": {
+    "jarName": "kubejs_actuallyadditions-neoforge-1.21.1-0.2.2.jar",
+    "modId": "kubejs_actuallyadditions",
+    "version": "1.21.1-0.2.2"
+  },
+  "kubejs_curios_neoforge_1.21.1-1.0.4.jar": {
+    "jarName": "kubejs_curios_neoforge_1.21.1-1.0.4.jar",
+    "modId": "kubejs_curios",
+    "version": "1.0.4"
+  },
+  "kubejs_enderio-neoforge-1.21.1-0.7.2.jar": {
+    "jarName": "kubejs_enderio-neoforge-1.21.1-0.7.2.jar",
+    "modId": "kubejs_enderio",
+    "version": "1.21.1-0.7.2"
+  },
+  "kubejs_naturesaura-1.0.1.jar": {
+    "jarName": "kubejs_naturesaura-1.0.1.jar",
+    "modId": "kubejs_naturesaura",
+    "version": "1.0.1"
+  },
+  "kubejsdelight-1.21.1-1.1.2.jar": {
+    "jarName": "kubejsdelight-1.21.1-1.1.2.jar",
+    "modId": "kubejsdelight",
+    "version": "1.1.2"
+  },
+  "kubejsoffline-neoforge-5.0.7.jar": {
+    "jarName": "kubejsoffline-neoforge-5.0.7.jar",
+    "modId": "kubejsoffline",
+    "version": "5.0.7"
+  },
+  "kubejspowah-1.3.1.jar": {
+    "jarName": "kubejspowah-1.3.1.jar",
+    "modId": "kubejspowah",
+    "version": "1.3.1"
+  },
+  "kubejsprojecte-1.3.1.jar": {
+    "jarName": "kubejsprojecte-1.3.1.jar",
+    "modId": "kubejsprojecte",
+    "version": "1.3.1"
+  },
+  "kubejstweaks-0.0.3-beta.jar": {
+    "jarName": "kubejstweaks-0.0.3-beta.jar",
+    "modId": "kubejstweaks",
+    "version": "0.0.3-beta"
+  },
+  "L_Ender\u0027s Cataclysm 1.21.1-3.15.jar": {
+    "jarName": "L_Ender\u0027s Cataclysm 1.21.1-3.15.jar",
+    "modId": "cataclysm",
+    "version": "3.15"
+  },
+  "laserbridges-1.21.1-neoforge-5.jar": {
+    "jarName": "laserbridges-1.21.1-neoforge-5.jar",
+    "modId": "laserbridges",
+    "version": "5"
+  },
+  "laserio-1.9.11.jar": {
+    "jarName": "laserio-1.9.11.jar",
+    "modId": "laserio",
+    "version": "1.9.11"
+  },
+  "LegendaryTooltips-1.21.1-neoforge-1.5.5.jar": {
+    "jarName": "LegendaryTooltips-1.21.1-neoforge-1.5.5.jar",
+    "modId": "legendarytooltips",
+    "version": "1.5.5"
+  },
+  "letmedespawn-1.21.x-neoforge-1.5.0.jar": {
+    "jarName": "letmedespawn-1.21.x-neoforge-1.5.0.jar",
+    "modId": "letmedespawn",
+    "version": "1.5.0"
+  },
+  "lionfishapi-2.6.jar": {
+    "jarName": "lionfishapi-2.6.jar",
+    "modId": "lionfishapi",
+    "version": "2.6"
+  },
+  "lithium-neoforge-0.15.0+mc1.21.1.jar": {
+    "jarName": "lithium-neoforge-0.15.0+mc1.21.1.jar",
+    "modId": "lithium",
+    "version": "0.15.0+mc1.21.1"
+  },
+  "lithostitched-neoforge-1.21.1-1.4.11.jar": {
+    "jarName": "lithostitched-neoforge-1.21.1-1.4.11.jar",
+    "modId": "lithostitched",
+    "version": "1.4.11"
+  },
+  "lmft-1.0.4+1.21-neoforge.jar": {
+    "jarName": "lmft-1.0.4+1.21-neoforge.jar",
+    "modId": "lmft",
+    "version": "1.0.4+1.21"
+  },
+  "logprot-1.21-3.5.jar": {
+    "jarName": "logprot-1.21-3.5.jar",
+    "modId": "logprot",
+    "version": "3.5"
+  },
+  "lootbundles-1.21.1-1.1.1.jar": {
+    "jarName": "lootbundles-1.21.1-1.1.1.jar",
+    "modId": "lootbundles",
+    "version": "1.21.1-1.1.1"
+  },
+  "lootjs-neoforge-1.21.1-3.4.3.jar": {
+    "jarName": "lootjs-neoforge-1.21.1-3.4.3.jar",
+    "modId": "lootjs",
+    "version": "1.21.1-3.4.3"
+  },
+  "lootr-neoforge-1.21-1.10.35.91.jar": {
+    "jarName": "lootr-neoforge-1.21-1.10.35.91.jar",
+    "modId": "lootr",
+    "version": "1.21-1.10.35.91"
+  },
+  "Lunar-neoforge-1.21.1-0.2.5.jar": {
+    "jarName": "Lunar-neoforge-1.21.1-0.2.5.jar",
+    "modId": "lunar",
+    "version": "0.2.5"
+  },
+  "macaws_bridges_delight-1.0.0-neoforge-1.21.1.jar": {
+    "jarName": "macaws_bridges_delight-1.0.0-neoforge-1.21.1.jar",
+    "modId": "macaws_bridges_delight",
+    "version": "1.0.0"
+  },
+  "mcjtylib-1.21-9.0.12.jar": {
+    "jarName": "mcjtylib-1.21-9.0.12.jar",
+    "modId": "mcjtylib",
+    "version": "1.21-9.0.12"
+  },
+  "mcw-bridges-3.1.1-mc1.21.1neoforge.jar": {
+    "jarName": "mcw-bridges-3.1.1-mc1.21.1neoforge.jar",
+    "modId": "mcwbridges",
+    "version": "3.1.1"
+  },
+  "mcw-doors-1.1.2-mc1.21.1neoforge.jar": {
+    "jarName": "mcw-doors-1.1.2-mc1.21.1neoforge.jar",
+    "modId": "mcwdoors",
+    "version": "1.1.2"
+  },
+  "mcw-fences-1.2.0-1.21.1neoforge.jar": {
+    "jarName": "mcw-fences-1.2.0-1.21.1neoforge.jar",
+    "modId": "mcwfences",
+    "version": "1.2.0"
+  },
+  "mcw-furniture-3.3.0-mc1.21.1neoforge.jar": {
+    "jarName": "mcw-furniture-3.3.0-mc1.21.1neoforge.jar",
+    "modId": "mcwfurnitures",
+    "version": "3.3.0"
+  },
+  "mcw-holidays-1.1.0-mc1.21.1neoforge.jar": {
+    "jarName": "mcw-holidays-1.1.0-mc1.21.1neoforge.jar",
+    "modId": "mcwholidays",
+    "version": "1.1.0"
+  },
+  "mcw-lights-1.1.2-mc1.21.1neoforge.jar": {
+    "jarName": "mcw-lights-1.1.2-mc1.21.1neoforge.jar",
+    "modId": "mcwlights",
+    "version": "1.1.2"
+  },
+  "mcw-paintings-1.0.5-1.21.1neoforge.jar": {
+    "jarName": "mcw-paintings-1.0.5-1.21.1neoforge.jar",
+    "modId": "mcwpaintings",
+    "version": "1.0.5"
+  },
+  "mcw-paths-1.1.0neoforge-mc1.21.1.jar": {
+    "jarName": "mcw-paths-1.1.0neoforge-mc1.21.1.jar",
+    "modId": "mcwpaths",
+    "version": "1.1.0"
+  },
+  "mcw-roofs-2.3.2-mc1.21.1neoforge.jar": {
+    "jarName": "mcw-roofs-2.3.2-mc1.21.1neoforge.jar",
+    "modId": "mcwroofs",
+    "version": "2.3.2"
+  },
+  "mcw-stairs-1.0.1-1.21.1neoforge.jar": {
+    "jarName": "mcw-stairs-1.0.1-1.21.1neoforge.jar",
+    "modId": "mcwstairs",
+    "version": "1.0.1"
+  },
+  "mcw-trapdoors-1.1.4-mc1.21.1neoforge.jar": {
+    "jarName": "mcw-trapdoors-1.1.4-mc1.21.1neoforge.jar",
+    "modId": "mcwtrpdoors",
+    "version": "1.1.4"
+  },
+  "mcw-windows-2.4.0-1.21.1neoforge.jar": {
+    "jarName": "mcw-windows-2.4.0-1.21.1neoforge.jar",
+    "modId": "mcwwindows",
+    "version": "2.4.0"
+  },
+  "mcwbyg-neoforge-1.21.1-1.2.1.jar": {
+    "jarName": "mcwbyg-neoforge-1.21.1-1.2.1.jar",
+    "modId": "mcwbyg",
+    "version": "1.21.1-1.2.1"
+  },
+  "mechanicals-1.21.1-1.0.12.jar": {
+    "jarName": "mechanicals-1.21.1-1.0.12.jar",
+    "modId": "mechanicals",
+    "version": "1.0.10"
+  },
+  "megacells-4.10.1.jar": {
+    "jarName": "megacells-4.10.1.jar",
+    "modId": "megacells",
+    "version": "4.10.1"
+  },
+  "Mekanism-1.21.1-10.7.14.79.jar": {
+    "jarName": "Mekanism-1.21.1-10.7.14.79.jar",
+    "modId": "mekanism",
+    "version": "10.7.14"
+  },
+  "mekanism_extras-1.21.1-1.2.2.jar": {
+    "jarName": "mekanism_extras-1.21.1-1.2.2.jar",
+    "modId": "mekanism_extras",
+    "version": "1.21.1-1.2.2"
+  },
+  "mekanism_turrets-2.1.5.jar": {
+    "jarName": "mekanism_turrets-2.1.5.jar",
+    "modId": "mekanism_turrets",
+    "version": "2.1.5"
+  },
+  "mekanism_unleashed-0.3.2.jar": {
+    "jarName": "mekanism_unleashed-0.3.2.jar",
+    "modId": "mekanism_unleashed",
+    "version": "1.21.1-0.3.2"
+  },
+  "mekanism_weaponry-2.1.0.jar": {
+    "jarName": "mekanism_weaponry-2.1.0.jar",
+    "modId": "mekanism_weaponry",
+    "version": "2.1.0"
+  },
+  "MekanismAdditions-1.21.1-10.7.14.79.jar": {
+    "jarName": "MekanismAdditions-1.21.1-10.7.14.79.jar",
+    "modId": "mekanismadditions",
+    "version": "10.7.14"
+  },
+  "MekanismAdvancedGenerators-1.21.1-2.1.1.jar": {
+    "jarName": "MekanismAdvancedGenerators-1.21.1-2.1.1.jar",
+    "modId": "mekanismadvancedgenerators",
+    "version": "10.7.14"
+  },
+  "mekanismcovers-1.3-BETA+1.21.jar": {
+    "jarName": "mekanismcovers-1.3-BETA+1.21.jar",
+    "modId": "mekanismcovers",
+    "version": "1.3-BETA+1.21"
+  },
+  "mekanismcurios-1.21.1-1.2.1.jar": {
+    "jarName": "mekanismcurios-1.21.1-1.2.1.jar",
+    "modId": "mekanismcurios",
+    "version": "1.2.1"
+  },
+  "MekanismGenerators-1.21.1-10.7.14.79.jar": {
+    "jarName": "MekanismGenerators-1.21.1-10.7.14.79.jar",
+    "modId": "mekanismgenerators",
+    "version": "10.7.14"
+  },
+  "MekanismLasers-1.12.1-1.1.10.2.jar": {
+    "jarName": "MekanismLasers-1.12.1-1.1.10.2.jar",
+    "modId": "mekanism_lasers",
+    "version": "1.1.10.2"
+  },
+  "MekanismTools-1.21.1-10.7.14.79.jar": {
+    "jarName": "MekanismTools-1.21.1-10.7.14.79.jar",
+    "modId": "mekanismtools",
+    "version": "10.7.14"
+  },
+  "mekanisticrouters-1.1.1.jar": {
+    "jarName": "mekanisticrouters-1.1.1.jar",
+    "modId": "mekanisticrouters",
+    "version": "1.1.1"
+  },
+  "MekaWeapons-1.21.1-2.7.jar": {
+    "jarName": "MekaWeapons-1.21.1-2.7.jar",
+    "modId": "mekaweapons",
+    "version": "2.7"
+  },
+  "mekmm-1.21.1-1.0.3.jar": {
+    "jarName": "mekmm-1.21.1-1.0.3.jar",
+    "modId": "mekmm",
+    "version": "1.21.1-1.0.3"
+  },
+  "melody_neoforge_1.0.10_MC_1.21.jar": {
+    "jarName": "melody_neoforge_1.0.10_MC_1.21.jar",
+    "modId": "melody",
+    "version": "1.0.10"
+  },
+  "merequester-neoforge-1.21.1-1.2.0.jar": {
+    "jarName": "merequester-neoforge-1.21.1-1.2.0.jar",
+    "modId": "merequester",
+    "version": "1.21.1-1.2.0"
+  },
+  "mes-1.3.5-1.21.jar": {
+    "jarName": "mes-1.3.5-1.21.jar",
+    "modId": "mes",
+    "version": "1.3.5-1.21"
+  },
+  "mffs-5.4.17.jar": {
+    "jarName": "mffs-5.4.17.jar",
+    "modId": "mffs",
+    "version": "5.4.17"
+  },
+  "mi-tweaks-1.8.11-1.21.1.jar": {
+    "jarName": "mi-tweaks-1.8.11-1.21.1.jar",
+    "modId": "mi_tweaks",
+    "version": "1.8.11-1.21.1"
+  },
+  "mininggadgets-1.18.6.jar": {
+    "jarName": "mininggadgets-1.18.6.jar",
+    "modId": "mininggadgets",
+    "version": "1.18.6"
+  },
+  "mns-1.0.8-1.21.jar": {
+    "jarName": "mns-1.0.8-1.21.jar",
+    "modId": "mns",
+    "version": "1.0.8-1.21"
+  },
+  "mob_grinding_utils-1.1.10+mc1.21.1.jar": {
+    "jarName": "mob_grinding_utils-1.1.10+mc1.21.1.jar",
+    "modId": "mob_grinding_utils",
+    "version": "1.1.10+mc1.21.1"
+  },
+  "MobLassos-v21.1.0-1.21.1-NeoForge.jar": {
+    "jarName": "MobLassos-v21.1.0-1.21.1-NeoForge.jar",
+    "modId": "moblassos",
+    "version": "21.1.0"
+  },
+  "modelfix-1.21-1.10.jar": {
+    "jarName": "modelfix-1.21-1.10.jar",
+    "modId": "modelfix",
+    "version": "1.21-1.10"
+  },
+  "Modern-Dynamics-0.9.6.jar": {
+    "jarName": "Modern-Dynamics-0.9.6.jar",
+    "modId": "moderndynamics",
+    "version": "0.9.6"
+  },
+  "Modern-Industrialization-2.3.10.jar": {
+    "jarName": "Modern-Industrialization-2.3.10.jar",
+    "modId": "modern_industrialization",
+    "version": "2.3.10"
+  },
+  "modernfix-neoforge-5.24.3+mc1.21.1.jar": {
+    "jarName": "modernfix-neoforge-5.24.3+mc1.21.1.jar",
+    "modId": "modernfix",
+    "version": "5.24.3+mc1.21.1"
+  },
+  "modonomicon-1.21.1-neoforge-1.115.1.jar": {
+    "jarName": "modonomicon-1.21.1-neoforge-1.115.1.jar",
+    "modId": "modonomicon",
+    "version": "1.115.1"
+  },
+  "modular-routers-13.2.3+mc1.21.1.jar": {
+    "jarName": "modular-routers-13.2.3+mc1.21.1.jar",
+    "modId": "modularrouters",
+    "version": "13.2.3"
+  },
+  "modular_machinery_reborn-1.21.1-2.4.7.jar": {
+    "jarName": "modular_machinery_reborn-1.21.1-2.4.7.jar",
+    "modId": "modular_machinery_reborn",
+    "version": "2.4.7"
+  },
+  "monolib-neoforge-1.21.1-2.1.0.jar": {
+    "jarName": "monolib-neoforge-1.21.1-2.1.0.jar",
+    "modId": "monolib",
+    "version": "2.1.0"
+  },
+  "moonlight-1.21-2.20.7-neoforge.jar": {
+    "jarName": "moonlight-1.21-2.20.7-neoforge.jar",
+    "modId": "moonlight",
+    "version": "1.21-2.20.7"
+  },
+  "MoreMekanismProcessing-1.21.1-6.5.jar": {
+    "jarName": "MoreMekanismProcessing-1.21.1-6.5.jar",
+    "modId": "moremekanismprocessing",
+    "version": "6.5"
+  },
+  "moreoverlays-1.23.2-mc1.21-neoforge.jar": {
+    "jarName": "moreoverlays-1.23.2-mc1.21-neoforge.jar",
+    "modId": "moreoverlays",
+    "version": "1.23.2-neoforge"
+  },
+  "morered-1.21.1-6.0.0.3.jar": {
+    "jarName": "morered-1.21.1-6.0.0.3.jar",
+    "modId": "morered",
+    "version": "6.0.0.3"
+  },
+  "Morph-o-Tool-1.8-39.jar": {
+    "jarName": "Morph-o-Tool-1.8-39.jar",
+    "modId": "morphtool",
+    "version": "1.8-39"
+  },
+  "MouseTweaks-neoforge-mc1.21-2.26.1.jar": {
+    "jarName": "MouseTweaks-neoforge-mc1.21-2.26.1.jar",
+    "modId": "mousetweaks",
+    "version": "2.26.1"
+  },
+  "mss-1.3.5-1.21.jar": {
+    "jarName": "mss-1.3.5-1.21.jar",
+    "modId": "mss",
+    "version": "1.3.5-1.21"
+  },
+  "mvs-4.3.0-1.21.jar": {
+    "jarName": "mvs-4.3.0-1.21.jar",
+    "modId": "mvs",
+    "version": "4.3.0-1.21"
+  },
+  "MysticalAgradditions-1.21.1-8.0.9.jar": {
+    "jarName": "MysticalAgradditions-1.21.1-8.0.9.jar",
+    "modId": "mysticalagradditions",
+    "version": "8.0.9"
+  },
+  "MysticalAgriculture-1.21.1-8.0.19.jar": {
+    "jarName": "MysticalAgriculture-1.21.1-8.0.19.jar",
+    "modId": "mysticalagriculture",
+    "version": "8.0.19"
+  },
+  "NaturesAura-41.7.jar": {
+    "jarName": "NaturesAura-41.7.jar",
+    "modId": "naturesaura",
+    "version": "41.7"
+  },
+  "NaturesCompass-1.21.1-3.0.3-neoforge.jar": {
+    "jarName": "NaturesCompass-1.21.1-3.0.3-neoforge.jar",
+    "modId": "naturescompass",
+    "version": "1.21.1-3.0.2-neoforge"
+  },
+  "Necronomicon-NeoForge-1.6.0+1.21.jar": {
+    "jarName": "Necronomicon-NeoForge-1.6.0+1.21.jar",
+    "modId": "necronomicon",
+    "version": "1.6.0"
+  },
+  "Neruina-2.2.11-neoforge+1.21.jar": {
+    "jarName": "Neruina-2.2.11-neoforge+1.21.jar",
+    "modId": "neruina",
+    "version": "2.2.11"
+  },
+  "netherportalfix-neoforge-1.21.1-21.1.1.jar": {
+    "jarName": "netherportalfix-neoforge-1.21.1-21.1.1.jar",
+    "modId": "netherportalfix",
+    "version": "21.1.1"
+  },
+  "NoChatReports-NEOFORGE-1.21.1-v2.9.1.jar": {
+    "jarName": "NoChatReports-NEOFORGE-1.21.1-v2.9.1.jar",
+    "modId": "nochatreports",
+    "version": "1.21.1-v2.9.1"
+  },
+  "noisium-neoforge-2.3.0+mc1.21-1.21.1.jar": {
+    "jarName": "noisium-neoforge-2.3.0+mc1.21-1.21.1.jar",
+    "modId": "noisium",
+    "version": "2.3.0+mc1.21-1.21.1"
+  },
+  "nolijium-0.5.6.jar": {
+    "jarName": "nolijium-0.5.6.jar",
+    "modId": "nolijium",
+    "version": "0.5.6"
+  },
+  "Not Enough Recipe Book-NEOFORGE-0.4.2+1.21.jar": {
+    "jarName": "Not Enough Recipe Book-NEOFORGE-0.4.2+1.21.jar",
+    "modId": "nerb",
+    "version": "0.4.2"
+  },
+  "not_enough_glyphs-1.21.1-4.2.2.0.jar": {
+    "jarName": "not_enough_glyphs-1.21.1-4.2.2.0.jar",
+    "modId": "not_enough_glyphs",
+    "version": "4.2.2.0"
+  },
+  "notenoughanimations-neoforge-1.10.1-mc1.21.jar": {
+    "jarName": "notenoughanimations-neoforge-1.10.1-mc1.21.jar",
+    "modId": "notenoughanimations",
+    "version": "1.10.1"
+  },
+  "Nullscape_1.21.x_v1.2.12.jar": {
+    "jarName": "Nullscape_1.21.x_v1.2.12.jar",
+    "modId": "nullscape",
+    "version": "1.2.12"
+  },
+  "observable-5.4.4.jar": {
+    "jarName": "observable-5.4.4.jar",
+    "modId": "observable",
+    "version": "5.4.4"
+  },
+  "occultism-1.21.1-neoforge-1.189.0.jar": {
+    "jarName": "occultism-1.21.1-neoforge-1.189.0.jar",
+    "modId": "occultism",
+    "version": "1.189.0"
+  },
+  "occultism_kubejs-1.21.1-neoforge-1.8.0.jar": {
+    "jarName": "occultism_kubejs-1.21.1-neoforge-1.8.0.jar",
+    "modId": "occultism_kubejs",
+    "version": "1.8.0"
+  },
+  "OctoLib-NEOFORGE-0.5.0.1.jar": {
+    "jarName": "OctoLib-NEOFORGE-0.5.0.1.jar",
+    "modId": "octolib",
+    "version": "0.5.0.1"
+  },
+  "Oh-The-Biomes-Weve-Gone-NeoForge-2.4.5.jar": {
+    "jarName": "Oh-The-Biomes-Weve-Gone-NeoForge-2.4.5.jar",
+    "modId": "biomeswevegone",
+    "version": "2.4.5"
+  },
+  "Oh-The-Trees-Youll-Grow-neoforge-1.21.1-5.0.14.jar": {
+    "jarName": "Oh-The-Trees-Youll-Grow-neoforge-1.21.1-5.0.14.jar",
+    "modId": "ohthetreesyoullgrow",
+    "version": "5.0.14"
+  },
+  "oritech-neoforge-0.17.3.jar": {
+    "jarName": "oritech-neoforge-0.17.3.jar",
+    "modId": "oritech",
+    "version": "0.17.3"
+  },
+  "overloadedarmorbar-neoforge-1.21-2.jar": {
+    "jarName": "overloadedarmorbar-neoforge-1.21-2.jar",
+    "modId": "overloadedarmorbar",
+    "version": "2"
+  },
+  "owo-lib-neoforge-0.12.15.5-beta.1+1.21.jar": {
+    "jarName": "owo-lib-neoforge-0.12.15.5-beta.1+1.21.jar",
+    "modId": "owo",
+    "version": "0.12.15.5-beta.1+1.21"
+  },
+  "packetfixer-3.1.4-1.20.5-1.21.X-merged.jar": {
+    "jarName": "packetfixer-3.1.4-1.20.5-1.21.X-merged.jar",
+    "modId": "packetfixer",
+    "version": "3.1.4"
+  },
+  "PackMenu-1.21.1-7.0.4.jar": {
+    "jarName": "PackMenu-1.21.1-7.0.4.jar",
+    "modId": "packmenu",
+    "version": "7.0.4"
+  },
+  "pamhc2crops-NEOFORGE-1.21.1-1.0.0.jar": {
+    "jarName": "pamhc2crops-NEOFORGE-1.21.1-1.0.0.jar",
+    "modId": "pamhc2crops",
+    "version": "1.0.0"
+  },
+  "pamhc2fantasy-NEOFORGE-1.21.0-1.0.2.jar": {
+    "jarName": "pamhc2fantasy-NEOFORGE-1.21.0-1.0.2.jar",
+    "modId": "pamhc2fantasy",
+    "version": "1.0.2"
+  },
+  "pamhc2foodcore-NEOFORGE-1.21.1-1.0.2.jar": {
+    "jarName": "pamhc2foodcore-NEOFORGE-1.21.1-1.0.2.jar",
+    "modId": "pamhc2foodcore",
+    "version": "1.0.2"
+  },
+  "pamhc2foodextended-NEOFORGE-1.21.1-1.0.0.jar": {
+    "jarName": "pamhc2foodextended-NEOFORGE-1.21.1-1.0.0.jar",
+    "modId": "pamhc2foodextended",
+    "version": "1.0.0"
+  },
+  "pamhc2trees-NEOFORGE-1.21.1-1.0.4.jar": {
+    "jarName": "pamhc2trees-NEOFORGE-1.21.1-1.0.4.jar",
+    "modId": "pamhc2trees",
+    "version": "1.0.4"
+  },
+  "Patchouli-1.21.1-92-NEOFORGE.jar": {
+    "jarName": "Patchouli-1.21.1-92-NEOFORGE.jar",
+    "modId": "patchouli",
+    "version": "1.21.1-92-NEOFORGE"
+  },
+  "Paxi-1.21.1-NeoForge-5.1.3.jar": {
+    "jarName": "Paxi-1.21.1-NeoForge-5.1.3.jar",
+    "modId": "paxi",
+    "version": "1.21.1-NeoForge-5.1.3"
+  },
+  "Pehkui-3.8.3+1.21-neoforge.jar": {
+    "jarName": "Pehkui-3.8.3+1.21-neoforge.jar",
+    "modId": "pehkui",
+    "version": "3.8.3+1.21-neoforge"
+  },
+  "Ping-Wheel-1.10.3-neoforge-1.21.1.jar": {
+    "jarName": "Ping-Wheel-1.10.3-neoforge-1.21.1.jar",
+    "modId": "pingwheel",
+    "version": "1.10.3"
+  },
+  "pipe_connector-neoforge-0.5.12.jar": {
+    "jarName": "pipe_connector-neoforge-0.5.12.jar",
+    "modId": "pipe_connector",
+    "version": "0.5.12"
+  },
+  "pipez-neoforge-1.21.1-1.2.19.jar": {
+    "jarName": "pipez-neoforge-1.21.1-1.2.19.jar",
+    "modId": "pipez",
+    "version": "1.21.1-1.2.19"
+  },
+  "Placebo-1.21.1-9.9.0.jar": {
+    "jarName": "Placebo-1.21.1-9.9.0.jar",
+    "modId": "placebo",
+    "version": "9.9.0"
+  },
+  "player-animation-lib-forge-2.0.1+1.21.1.jar": {
+    "jarName": "player-animation-lib-forge-2.0.1+1.21.1.jar",
+    "modId": "playeranimator",
+    "version": "2.0.1+1.21.1"
+  },
+  "pmc-1.0.1.jar": {
+    "jarName": "pmc-1.0.1.jar",
+    "modId": "pmc",
+    "version": "1.0.1"
+  },
+  "pneumaticcraft-repressurized-8.2.13+mc1.21.1.jar": {
+    "jarName": "pneumaticcraft-repressurized-8.2.13+mc1.21.1.jar",
+    "modId": "pneumaticcraft",
+    "version": "8.2.13"
+  },
+  "pocketstorage-1.2.5+1.21.1-b3.jar": {
+    "jarName": "pocketstorage-1.2.5+1.21.1-b3.jar",
+    "modId": "pocketstorage",
+    "version": "1.2.5"
+  },
+  "polyeng-0.4.1.jar": {
+    "jarName": "polyeng-0.4.1.jar",
+    "modId": "polyeng",
+    "version": "0.4.1"
+  },
+  "polylib-2100.0.3-build.172-neoforge.jar": {
+    "jarName": "polylib-2100.0.3-build.172-neoforge.jar",
+    "modId": "polylib",
+    "version": "2100.0.3-build.172"
+  },
+  "polymorph-neoforge-1.1.0+1.21.1.jar": {
+    "jarName": "polymorph-neoforge-1.1.0+1.21.1.jar",
+    "modId": "polymorph",
+    "version": "1.1.0+1.21.1"
+  },
+  "ponderjs-neoforge-1.21.1-2.1.3.jar": {
+    "jarName": "ponderjs-neoforge-1.21.1-2.1.3.jar",
+    "modId": "ponderjs",
+    "version": "1.21.1-2.1.3"
+  },
+  "PortableCraftingTable-neoforge-1.21.1-3.2.6.jar": {
+    "jarName": "PortableCraftingTable-neoforge-1.21.1-3.2.6.jar",
+    "modId": "portablecraftingtable",
+    "version": "3.2.6"
+  },
+  "potentials-neoforge-1.21-0.7.0.jar": {
+    "jarName": "potentials-neoforge-1.21-0.7.0.jar",
+    "modId": "potentials",
+    "version": "0.7.0"
+  },
+  "potionsmaster-21.1.113-0.7.1-packdev.jar": {
+    "jarName": "potionsmaster-21.1.113-0.7.1-packdev.jar",
+    "modId": "potionsmaster",
+    "version": "0.7.1-packdev"
+  },
+  "Powah-6.2.6.jar": {
+    "jarName": "Powah-6.2.6.jar",
+    "modId": "powah",
+    "version": "6.2.6"
+  },
+  "prefab-neoforge-1.0.3.jar": {
+    "jarName": "prefab-neoforge-1.0.3.jar",
+    "modId": "prefab",
+    "version": "1.0.3"
+  },
+  "prickle-neoforge-1.21.1-21.1.8.jar": {
+    "jarName": "prickle-neoforge-1.21.1-21.1.8.jar",
+    "modId": "prickle",
+    "version": "21.1.8"
+  },
+  "Prism-1.21.1-neoforge-1.0.11.jar": {
+    "jarName": "Prism-1.21.1-neoforge-1.0.11.jar",
+    "modId": "prism",
+    "version": "1.0.11"
+  },
+  "productivebees-1.21.1-13.8.0.jar": {
+    "jarName": "productivebees-1.21.1-13.8.0.jar",
+    "modId": "productivebees",
+    "version": "1.21.1-13.8.0"
+  },
+  "productivemetalworks-1.21.1-1.10.1.jar": {
+    "jarName": "productivemetalworks-1.21.1-1.10.1.jar",
+    "modId": "productivemetalworks",
+    "version": "1.21.1-1.10.1"
+  },
+  "productiveslimes-1.4.14-1.21.1.jar": {
+    "jarName": "productiveslimes-1.4.14-1.21.1.jar",
+    "modId": "productiveslimes",
+    "version": "1.4.14-1.21.1"
+  },
+  "productivetrees-1.21.1-0.7.0.jar": {
+    "jarName": "productivetrees-1.21.1-0.7.0.jar",
+    "modId": "productivetrees",
+    "version": "1.21.1-0.7.0"
+  },
+  "ProjectE-1.21.1-PE1.1.0.jar": {
+    "jarName": "ProjectE-1.21.1-PE1.1.0.jar",
+    "modId": "projecte",
+    "version": "1.1.0"
+  },
+  "PuzzlesLib-v21.1.38-1.21.1-NeoForge.jar": {
+    "jarName": "PuzzlesLib-v21.1.38-1.21.1-NeoForge.jar",
+    "modId": "puzzleslib",
+    "version": "21.1.38"
+  },
+  "pylons-1.21.1-5.2.1.jar": {
+    "jarName": "pylons-1.21.1-5.2.1.jar",
+    "modId": "pylons",
+    "version": "5.2.1"
+  },
+  "railcraft-reborn-1.21.1-1.2.5.jar": {
+    "jarName": "railcraft-reborn-1.21.1-1.2.5.jar",
+    "modId": "railcraft",
+    "version": "1.2.5"
+  },
+  "rangedpumps-1.3.0.jar": {
+    "jarName": "rangedpumps-1.3.0.jar",
+    "modId": "rangedpumps",
+    "version": "1.3.0"
+  },
+  "rarcompat-1.21-0.9.6.jar": {
+    "jarName": "rarcompat-1.21-0.9.6.jar",
+    "modId": "rarcompat",
+    "version": "0.9.6"
+  },
+  "recepiesfromjoe-3.0.4-neoforge-1.21.1.jar": {
+    "jarName": "recepiesfromjoe-3.0.4-neoforge-1.21.1.jar",
+    "modId": "recepiesfromjoe",
+    "version": "1.0.0"
+  },
+  "rechiseled-1.1.6a-neoforge-mc1.21.jar": {
+    "jarName": "rechiseled-1.1.6a-neoforge-mc1.21.jar",
+    "modId": "rechiseled",
+    "version": "1.1.6+a"
+  },
+  "recipeessentials-1.21-4.0.jar": {
+    "jarName": "recipeessentials-1.21-4.0.jar",
+    "modId": "recipeessentials",
+    "version": "4.0"
+  },
+  "redirected-neoforge-1.0.0-1.21.1.jar": {
+    "jarName": "redirected-neoforge-1.0.0-1.21.1.jar",
+    "modId": "redirected",
+    "version": "1.0.0"
+  },
+  "refinedstorage-curios-integration-1.0.0.jar": {
+    "jarName": "refinedstorage-curios-integration-1.0.0.jar",
+    "modId": "refinedstorage_curios_integration",
+    "version": "1.0.0"
+  },
+  "refinedstorage-jei-integration-neoforge-1.0.0.jar": {
+    "jarName": "refinedstorage-jei-integration-neoforge-1.0.0.jar",
+    "modId": "refinedstorage_jei_integration",
+    "version": "1.0.0"
+  },
+  "refinedstorage-mekanism-integration-1.0.0.jar": {
+    "jarName": "refinedstorage-mekanism-integration-1.0.0.jar",
+    "modId": "refinedstorage_mekanism_integration",
+    "version": "1.0.0"
+  },
+  "refinedstorage-neoforge-2.0.0-beta.8.jar": {
+    "jarName": "refinedstorage-neoforge-2.0.0-beta.8.jar",
+    "modId": "refinedstorage",
+    "version": "2.0.0-beta.8"
+  },
+  "refinedstorage-quartz-arsenal-neoforge-1.0.4.jar": {
+    "jarName": "refinedstorage-quartz-arsenal-neoforge-1.0.4.jar",
+    "modId": "refinedstorage_quartz_arsenal",
+    "version": "1.0.4"
+  },
+  "relics-1.21.1-0.10.7.5.jar": {
+    "jarName": "relics-1.21.1-0.10.7.5.jar",
+    "modId": "relics",
+    "version": "0.10.7.5"
+  },
+  "reliquary-1.21.1-2.0.56.1278.jar": {
+    "jarName": "reliquary-1.21.1-2.0.56.1278.jar",
+    "modId": "reliquary",
+    "version": "2.0.56"
+  },
+  "reliquified_ars_nouveau-1.21.1-0.6.jar": {
+    "jarName": "reliquified_ars_nouveau-1.21.1-0.6.jar",
+    "modId": "reliquified_ars_nouveau",
+    "version": "0.6"
+  },
+  "reliquified_lenders_cataclysm-1.21.1-0.1.jar": {
+    "jarName": "reliquified_lenders_cataclysm-1.21.1-0.1.jar",
+    "modId": "reliquified_lenders_cataclysm",
+    "version": "0.1"
+  },
+  "repurposed_structures-7.5.17+1.21.1-neoforge.jar": {
+    "jarName": "repurposed_structures-7.5.17+1.21.1-neoforge.jar",
+    "modId": "repurposed_structures",
+    "version": "7.5.17+1.21.1-neoforge"
+  },
+  "resourcefulconfig-neoforge-1.21-3.0.11.jar": {
+    "jarName": "resourcefulconfig-neoforge-1.21-3.0.11.jar",
+    "modId": "resourcefulconfig",
+    "version": "3.0.11"
+  },
+  "resourcefullib-neoforge-1.21-3.0.12.jar": {
+    "jarName": "resourcefullib-neoforge-1.21-3.0.12.jar",
+    "modId": "resourcefullib",
+    "version": "3.0.12"
+  },
+  "restrictions-1.21-7.0.3.jar": {
+    "jarName": "restrictions-1.21-7.0.3.jar",
+    "modId": "restrictions",
+    "version": "1.21-7.0.3"
+  },
+  "rftoolsbase-1.21-6.0.8.jar": {
+    "jarName": "rftoolsbase-1.21-6.0.8.jar",
+    "modId": "rftoolsbase",
+    "version": "1.21-6.0.8"
+  },
+  "rftoolsbuilder-1.21-7.0.3.jar": {
+    "jarName": "rftoolsbuilder-1.21-7.0.3.jar",
+    "modId": "rftoolsbuilder",
+    "version": "1.21-7.0.3"
+  },
+  "rftoolspower-1.21-7.0.3.jar": {
+    "jarName": "rftoolspower-1.21-7.0.3.jar",
+    "modId": "rftoolspower",
+    "version": "1.21-7.0.3"
+  },
+  "rftoolsstorage-1.21-6.0.2.jar": {
+    "jarName": "rftoolsstorage-1.21-6.0.2.jar",
+    "modId": "rftoolsstorage",
+    "version": "1.21-6.0.2"
+  },
+  "rftoolsutility-1.21-7.0.7.jar": {
+    "jarName": "rftoolsutility-1.21-7.0.7.jar",
+    "modId": "rftoolsutility",
+    "version": "1.21-7.0.7"
+  },
+  "rhino-2101.2.7-build.74.jar": {
+    "jarName": "rhino-2101.2.7-build.74.jar",
+    "modId": "rhino",
+    "version": "2101.2.7-build.74"
+  },
+  "Ribbits-1.21.1-NeoForge-4.1.2.jar": {
+    "jarName": "Ribbits-1.21.1-NeoForge-4.1.2.jar",
+    "modId": "ribbits",
+    "version": "1.21.1-NeoForge-4.1.2"
+  },
+  "RootsClassic-1.21.1-1.5.5.jar": {
+    "jarName": "RootsClassic-1.21.1-1.5.5.jar",
+    "modId": "rootsclassic",
+    "version": "1.21.1-1.5.5"
+  },
+  "rsinfinitybooster-neoforge-1.21.1-1.0.0.48.jar": {
+    "jarName": "rsinfinitybooster-neoforge-1.21.1-1.0.0.48.jar",
+    "modId": "rsinfinitybooster",
+    "version": "1.21.1-1.0.0.48"
+  },
+  "runelic-neoforge-1.21.1-21.1.3.jar": {
+    "jarName": "runelic-neoforge-1.21.1-21.1.3.jar",
+    "modId": "runelic",
+    "version": "21.1.3"
+  },
+  "saturn-mc1.21.1-0.1.5.jar": {
+    "jarName": "saturn-mc1.21.1-0.1.5.jar",
+    "modId": "saturn",
+    "version": "0.1.5"
+  },
+  "sawmill-1.21-1.5.21-neoforge.jar": {
+    "jarName": "sawmill-1.21-1.5.21-neoforge.jar",
+    "modId": "sawmill",
+    "version": "1.21-1.5.21"
+  },
+  "ScalableCatsForce-NeoForge-3.7.1-build-11-with-library.jar": {
+    "jarName": "ScalableCatsForce-NeoForge-3.7.1-build-11-with-library.jar"
+  },
+  "Searchables-neoforge-1.21.1-1.0.2.jar": {
+    "jarName": "Searchables-neoforge-1.21.1-1.0.2.jar",
+    "modId": "searchables",
+    "version": "1.0.2"
+  },
+  "SereneSeasons-neoforge-1.21.1-10.1.0.3.jar": {
+    "jarName": "SereneSeasons-neoforge-1.21.1-10.1.0.3.jar",
+    "modId": "sereneseasons",
+    "version": "10.1.0.3"
+  },
+  "servercore-neoforge-1.5.5+1.21.1.jar": {
+    "jarName": "servercore-neoforge-1.5.5+1.21.1.jar",
+    "modId": "servercore",
+    "version": "1.5.5+1.21.1"
+  },
+  "sgearmetalworks-1.21.1-1.4.3.jar": {
+    "jarName": "sgearmetalworks-1.21.1-1.4.3.jar",
+    "modId": "sgearmetalworks",
+    "version": "1.21.1-1.4.3"
+  },
+  "shrink-2.0.1.47-neoforge.jar": {
+    "jarName": "shrink-2.0.1.47-neoforge.jar",
+    "modId": "shrink",
+    "version": "2.0.1.47"
+  },
+  "silent-gear-1.21.1-neoforge-4.0.26.jar": {
+    "jarName": "silent-gear-1.21.1-neoforge-4.0.26.jar",
+    "modId": "silentgear",
+    "version": "4.0.26"
+  },
+  "silent-lib-1.21.1-neoforge-10.5.1.jar": {
+    "jarName": "silent-lib-1.21.1-neoforge-10.5.1.jar",
+    "modId": "silentlib",
+    "version": "10.5.1"
+  },
+  "silentgems-1.21.1-neoforge-5.0.3.jar": {
+    "jarName": "silentgems-1.21.1-neoforge-5.0.3.jar",
+    "modId": "silentgems",
+    "version": "5.0.3"
+  },
+  "simple_weather-1.0.13.jar": {
+    "jarName": "simple_weather-1.0.13.jar",
+    "modId": "simple_weather",
+    "version": "1.0.13"
+  },
+  "simplemagnets-1.1.12c-neoforge-mc1.21.jar": {
+    "jarName": "simplemagnets-1.1.12c-neoforge-mc1.21.jar",
+    "modId": "simplemagnets",
+    "version": "1.1.12+c"
+  },
+  "simplylight-1.5.3+1.21.1-b4.jar": {
+    "jarName": "simplylight-1.5.3+1.21.1-b4.jar",
+    "modId": "simplylight",
+    "version": "1.5.3"
+  },
+  "SmartBrainLib-neoforge-1.21.1-1.16.10.jar": {
+    "jarName": "SmartBrainLib-neoforge-1.21.1-1.16.10.jar",
+    "modId": "smartbrainlib",
+    "version": "1.16.10"
+  },
+  "smoothchunk-1.21-4.1.jar": {
+    "jarName": "smoothchunk-1.21-4.1.jar",
+    "modId": "smoothchunk",
+    "version": "4.1"
+  },
+  "SnowRealMagic-1.21.1-NeoForge-12.1.2.jar": {
+    "jarName": "SnowRealMagic-1.21.1-NeoForge-12.1.2.jar",
+    "modId": "snowrealmagic",
+    "version": "12.1.2+neoforge"
+  },
+  "snowundertrees-1.21.1-1.5.jar": {
+    "jarName": "snowundertrees-1.21.1-1.5.jar",
+    "modId": "snowundertrees",
+    "version": "1.5"
+  },
+  "sodium-neoforge-0.6.13+mc1.21.1.jar": {
+    "jarName": "sodium-neoforge-0.6.13+mc1.21.1.jar",
+    "modId": "sodium",
+    "version": "0.6.13+mc1.21.1"
+  },
+  "SolarFluxReborn-1.21.1-21.1.8.jar": {
+    "jarName": "SolarFluxReborn-1.21.1-21.1.8.jar",
+    "modId": "solarflux",
+    "version": "21.1.8"
+  },
+  "solcarrot-1.21.1-1.16.5.jar": {
+    "jarName": "solcarrot-1.21.1-1.16.5.jar",
+    "modId": "solcarrot",
+    "version": "1.16.5"
+  },
+  "sophisticatedbackpacks-1.21.1-3.24.19.1296.jar": {
+    "jarName": "sophisticatedbackpacks-1.21.1-3.24.19.1296.jar",
+    "modId": "sophisticatedbackpacks",
+    "version": "3.24.19"
+  },
+  "sophisticatedbackpackscreateintegration-1.21.1-0.1.3.13.jar": {
+    "jarName": "sophisticatedbackpackscreateintegration-1.21.1-0.1.3.13.jar",
+    "modId": "sophisticatedbackpackscreateintegration",
+    "version": "0.1.3"
+  },
+  "sophisticatedcore-1.21.1-1.3.62.1074.jar": {
+    "jarName": "sophisticatedcore-1.21.1-1.3.62.1074.jar",
+    "modId": "sophisticatedcore",
+    "version": "1.3.62"
+  },
+  "sophisticatedstorage-1.21.1-1.4.47.1223.jar": {
+    "jarName": "sophisticatedstorage-1.21.1-1.4.47.1223.jar",
+    "modId": "sophisticatedstorage",
+    "version": "1.4.47"
+  },
+  "sophisticatedstoragecreateintegration-1.21.1-0.1.11.37.jar": {
+    "jarName": "sophisticatedstoragecreateintegration-1.21.1-0.1.11.37.jar",
+    "modId": "sophisticatedstoragecreateintegration",
+    "version": "0.1.11"
+  },
+  "soulshards-1.21-1.3.15-neoforge.jar": {
+    "jarName": "soulshards-1.21-1.3.15-neoforge.jar",
+    "modId": "soulshards",
+    "version": "1.3.15"
+  },
+  "sound-physics-remastered-neoforge-1.21.1-1.4.15.jar": {
+    "jarName": "sound-physics-remastered-neoforge-1.21.1-1.4.15.jar",
+    "modId": "sound_physics_remastered",
+    "version": "1.21.1-1.4.15"
+  },
+  "spark-1.10.124-neoforge.jar": {
+    "jarName": "spark-1.10.124-neoforge.jar",
+    "modId": "spark",
+    "version": "1.10.124"
+  },
+  "Sparkweave-NeoForge-0.510.0.jar": {
+    "jarName": "Sparkweave-NeoForge-0.510.0.jar",
+    "modId": "sparkweave",
+    "version": "0.510.0"
+  },
+  "stellaris-1.21-neoforge-1.4.5.jar": {
+    "jarName": "stellaris-1.21-neoforge-1.4.5.jar",
+    "modId": "stellaris",
+    "version": "1.4.5"
+  },
+  "stevescarts-1.21-1.2.16-neoforge.jar": {
+    "jarName": "stevescarts-1.21-1.2.16-neoforge.jar",
+    "modId": "stevescarts",
+    "version": "1.2.16"
+  },
+  "Storage Drawers-neoforge-1.21.1-13.8.13.jar": {
+    "jarName": "Storage Drawers-neoforge-1.21.1-13.8.13.jar",
+    "modId": "storagedrawers",
+    "version": "13.8.13"
+  },
+  "storage_allthemodium_upgrade-2.0.jar": {
+    "jarName": "storage_allthemodium_upgrade-2.0.jar",
+    "modId": "storage_allthemodium_upgrade",
+    "version": "2.0"
+  },
+  "Structory_1.21.x_v1.3.11.jar": {
+    "jarName": "Structory_1.21.x_v1.3.11.jar",
+    "modId": "structory",
+    "version": "1.3.12"
+  },
+  "Structory_Towers_1.21.x_v1.0.13.jar": {
+    "jarName": "Structory_Towers_1.21.x_v1.0.13.jar",
+    "modId": "structory_towers",
+    "version": "1.0.13"
+  },
+  "structureessentials-1.21.1-4.8.jar": {
+    "jarName": "structureessentials-1.21.1-4.8.jar",
+    "modId": "structureessentials",
+    "version": "4.8"
+  },
+  "structurify-neoforge-1.0.21+mc1.21.1.jar": {
+    "jarName": "structurify-neoforge-1.0.21+mc1.21.1.jar",
+    "modId": "structurify",
+    "version": "1.0.21"
+  },
+  "structurize-1.0.786-1.21.1-snapshot.jar": {
+    "jarName": "structurize-1.0.786-1.21.1-snapshot.jar",
+    "modId": "structurize",
+    "version": "1.0.786-1.21.1-snapshot"
+  },
+  "Super Factory Manager (SFM)-MC1.21.1-4.23.0.jar": {
+    "jarName": "Super Factory Manager (SFM)-MC1.21.1-4.23.0.jar",
+    "modId": "sfm",
+    "version": "4.23.0"
+  },
+  "supermartijn642configlib-1.1.8-neoforge-mc1.21.jar": {
+    "jarName": "supermartijn642configlib-1.1.8-neoforge-mc1.21.jar",
+    "modId": "supermartijn642configlib",
+    "version": "1.1.8"
+  },
+  "supermartijn642corelib-1.1.18a-neoforge-mc1.21.jar": {
+    "jarName": "supermartijn642corelib-1.1.18a-neoforge-mc1.21.jar",
+    "modId": "supermartijn642corelib",
+    "version": "1.1.18+a"
+  },
+  "supplementaries-1.21-3.4.4-neoforge.jar": {
+    "jarName": "supplementaries-1.21-3.4.4-neoforge.jar",
+    "modId": "supplementaries",
+    "version": "1.21-3.4.4"
+  },
+  "suppsquared-1.21-1.2.10-neoforge.jar": {
+    "jarName": "suppsquared-1.21-1.2.10-neoforge.jar",
+    "modId": "suppsquared",
+    "version": "1.21-1.2.10"
+  },
+  "t_and_t-neoforge-fabric-1.13.2.jar": {
+    "jarName": "t_and_t-neoforge-fabric-1.13.2.jar",
+    "modId": "t_and_t",
+    "version": "1.13.2"
+  },
+  "tempad-1.21.1-3.0.4-all.jar": {
+    "jarName": "tempad-1.21.1-3.0.4-all.jar",
+    "modId": "tempad",
+    "version": "3.0.4"
+  },
+  "TerraBlender-neoforge-1.21.1-4.1.0.8.jar": {
+    "jarName": "TerraBlender-neoforge-1.21.1-4.1.0.8.jar",
+    "modId": "terrablender",
+    "version": "4.1.0.8"
+  },
+  "tesseract-api-neoforge-1.8.16-1.21.1.jar": {
+    "jarName": "tesseract-api-neoforge-1.8.16-1.21.1.jar",
+    "modId": "tesseract_api",
+    "version": "1.8.16-1.21.1"
+  },
+  "the_bumblezone-7.10.0+1.21.1-neoforge.jar": {
+    "jarName": "the_bumblezone-7.10.0+1.21.1-neoforge.jar",
+    "modId": "the_bumblezone",
+    "version": "7.10.0+1.21.1-neoforge"
+  },
+  "The_Undergarden-1.21.1-0.9.3.jar": {
+    "jarName": "The_Undergarden-1.21.1-0.9.3.jar",
+    "modId": "undergarden",
+    "version": "0.9.3"
+  },
+  "theurgy-1.21.1-neoforge-1.63.0.jar": {
+    "jarName": "theurgy-1.21.1-neoforge-1.63.0.jar",
+    "modId": "theurgy",
+    "version": "1.63.0"
+  },
+  "theurgy_kubejs-1.21.1-neoforge-1.4.0.jar": {
+    "jarName": "theurgy_kubejs-1.21.1-neoforge-1.4.0.jar",
+    "modId": "theurgy_kubejs",
+    "version": "1.4.0"
+  },
+  "tiab-neoforge-6.5.0.jar": {
+    "jarName": "tiab-neoforge-6.5.0.jar",
+    "modId": "tiab",
+    "version": "6.5.0"
+  },
+  "titanium-1.21-4.0.37.jar": {
+    "jarName": "titanium-1.21-4.0.37.jar",
+    "modId": "titanium",
+    "version": "4.0.37"
+  },
+  "ToastControl-1.21.1-9.0.1.jar": {
+    "jarName": "ToastControl-1.21.1-9.0.1.jar",
+    "modId": "toastcontrol",
+    "version": "9.0.1"
+  },
+  "tombstone-neoforge-1.21.1-9.4.6.jar": {
+    "jarName": "tombstone-neoforge-1.21.1-9.4.6.jar",
+    "modId": "tombstone",
+    "version": "9.4.6"
+  },
+  "toms_storage-1.21-2.2.2.jar": {
+    "jarName": "toms_storage-1.21-2.2.2.jar",
+    "modId": "toms_storage",
+    "version": "2.2.2"
+  },
+  "toofast-1.21.0-0.4.3.5.jar": {
+    "jarName": "toofast-1.21.0-0.4.3.5.jar",
+    "modId": "toofast",
+    "version": "0.4.3.5"
+  },
+  "torchmaster-neoforge-1.21.1-21.1.5-beta.jar": {
+    "jarName": "torchmaster-neoforge-1.21.1-21.1.5-beta.jar",
+    "modId": "torchmaster",
+    "version": "21.1.5-beta"
+  },
+  "trade-cycling-neoforge-1.21.1-1.0.18.jar": {
+    "jarName": "trade-cycling-neoforge-1.21.1-1.0.18.jar",
+    "modId": "trade_cycling",
+    "version": "1.21.1-1.0.18"
+  },
+  "trashcans-1.0.18c-neoforge-mc1.21.jar": {
+    "jarName": "trashcans-1.0.18c-neoforge-mc1.21.jar",
+    "modId": "trashcans",
+    "version": "1.0.18+c"
+  },
+  "trashslot-neoforge-1.21.1-21.1.4.jar": {
+    "jarName": "trashslot-neoforge-1.21.1-21.1.4.jar",
+    "modId": "trashslot",
+    "version": "21.1.4"
+  },
+  "trenzalore-neo-6.1.1+mc1.21.1.jar": {
+    "jarName": "trenzalore-neo-6.1.1+mc1.21.1.jar",
+    "modId": "trenzalore",
+    "version": "6.1.1"
+  },
+  "Tropicraft-9.8.1.jar": {
+    "jarName": "Tropicraft-9.8.1.jar",
+    "modId": "tropicraft",
+    "version": "9.8.1"
+  },
+  "twilightforest-1.21.1-4.7.3196-universal.jar": {
+    "jarName": "twilightforest-1.21.1-4.7.3196-universal.jar",
+    "modId": "twilightforest",
+    "version": "4.7.3196"
+  },
+  "txnilib-neoforge-1.0.24-1.21.1.jar": {
+    "jarName": "txnilib-neoforge-1.0.24-1.21.1.jar",
+    "modId": "txnilib",
+    "version": "1.0.24"
+  },
+  "underground_village-1.5.5.jar": {
+    "jarName": "underground_village-1.5.5.jar",
+    "modId": "underground_village",
+    "version": "1.5.5"
+  },
+  "UniLib-1.1.1+1.21.1-neoforge.jar": {
+    "jarName": "UniLib-1.1.1+1.21.1-neoforge.jar",
+    "modId": "unilib",
+    "version": "1.1.1"
+  },
+  "universalgrid-neoforge-1.21.1-0.2.2.jar": {
+    "jarName": "universalgrid-neoforge-1.21.1-0.2.2.jar",
+    "modId": "universalgrid",
+    "version": "1.21.1-0.2.2"
+  },
+  "uranium_compat-0.1.jar": {
+    "jarName": "uranium_compat-0.1.jar",
+    "modId": "uranium_compat",
+    "version": "1.0.0"
+  },
+  "utilitarian-1.21.1-0.14.0.jar": {
+    "jarName": "utilitarian-1.21.1-0.14.0.jar",
+    "modId": "utilitarian",
+    "version": "1.21.1-0.14.0"
+  },
+  "valhelsia_core-neoforge-1.21.1-1.1.5.jar": {
+    "jarName": "valhelsia_core-neoforge-1.21.1-1.1.5.jar",
+    "modId": "valhelsia_core",
+    "version": "1.1.5"
+  },
+  "Waddles-neoforge-1.21-0.11.1.jar": {
+    "jarName": "Waddles-neoforge-1.21-0.11.1.jar",
+    "modId": "waddles",
+    "version": "0.11.1"
+  },
+  "watut-neoforge-1.21.0-1.2.7.jar": {
+    "jarName": "watut-neoforge-1.21.0-1.2.7.jar",
+    "modId": "watut",
+    "version": "1.21.0-1.2.7"
+  },
+  "waystones-neoforge-1.21.1-21.1.22.jar": {
+    "jarName": "waystones-neoforge-1.21.1-21.1.22.jar",
+    "modId": "waystones",
+    "version": "21.1.22"
+  },
+  "wirelesschargers-1.0.9a-neoforge-mc1.21.jar": {
+    "jarName": "wirelesschargers-1.0.9a-neoforge-mc1.21.jar",
+    "modId": "wirelesschargers",
+    "version": "1.0.9+a"
+  },
+  "wits-1.3.0+1.21-neoforge.jar": {
+    "jarName": "wits-1.3.0+1.21-neoforge.jar",
+    "modId": "wits",
+    "version": "1.3.0+1.21-neoforge"
+  },
+  "xnet-1.21-7.0.6.jar": {
+    "jarName": "xnet-1.21-7.0.6.jar",
+    "modId": "xnet",
+    "version": "1.21-7.0.6"
+  },
+  "xnetgases-1.21.1-6.0.1.jar": {
+    "jarName": "xnetgases-1.21.1-6.0.1.jar",
+    "modId": "xnetgases",
+    "version": "6.0.1"
+  },
+  "xptome-1.21.1-2.4.jar": {
+    "jarName": "xptome-1.21.1-2.4.jar",
+    "modId": "xpbook",
+    "version": "2.4"
+  },
+  "xycraft_core-0.7.53-all.jar": {
+    "jarName": "xycraft_core-0.7.53-all.jar",
+    "modId": "xycraft_core",
+    "version": "0.7.53"
+  },
+  "xycraft_machines-0.7.53.jar": {
+    "jarName": "xycraft_machines-0.7.53.jar",
+    "modId": "xycraft_machines",
+    "version": "0.7.53"
+  },
+  "xycraft_world-0.7.53.jar": {
+    "jarName": "xycraft_world-0.7.53.jar",
+    "modId": "xycraft_world",
+    "version": "0.7.53"
+  },
+  "yeetusexperimentus-neoforge-87.0.0.jar": {
+    "jarName": "yeetusexperimentus-neoforge-87.0.0.jar",
+    "modId": "yeetusexperimentus",
+    "version": "87.0.0"
+  },
+  "yet_another_config_lib_v3-3.7.1+1.21.1-neoforge.jar": {
+    "jarName": "yet_another_config_lib_v3-3.7.1+1.21.1-neoforge.jar",
+    "modId": "yet_another_config_lib_v3",
+    "version": "3.7.1+1.21.1-neoforge"
+  },
+  "YungsApi-1.21.1-NeoForge-5.1.6.jar": {
+    "jarName": "YungsApi-1.21.1-NeoForge-5.1.6.jar",
+    "modId": "yungsapi",
+    "version": "1.21.1-NeoForge-5.1.6"
+  },
+  "YungsBetterDesertTemples-1.21.1-NeoForge-4.1.5.jar": {
+    "jarName": "YungsBetterDesertTemples-1.21.1-NeoForge-4.1.5.jar",
+    "modId": "betterdeserttemples",
+    "version": "1.21.1-NeoForge-4.1.5"
+  },
+  "YungsBetterDungeons-1.21.1-NeoForge-5.1.4.jar": {
+    "jarName": "YungsBetterDungeons-1.21.1-NeoForge-5.1.4.jar",
+    "modId": "betterdungeons",
+    "version": "1.21.1-NeoForge-5.1.4"
+  },
+  "YungsBetterEndIsland-1.21.1-NeoForge-3.1.2.jar": {
+    "jarName": "YungsBetterEndIsland-1.21.1-NeoForge-3.1.2.jar",
+    "modId": "betterendisland",
+    "version": "1.21.1-NeoForge-3.1.2"
+  },
+  "YungsBetterJungleTemples-1.21.1-NeoForge-3.1.2.jar": {
+    "jarName": "YungsBetterJungleTemples-1.21.1-NeoForge-3.1.2.jar",
+    "modId": "betterjungletemples",
+    "version": "1.21.1-NeoForge-3.1.2"
+  },
+  "YungsBetterMineshafts-1.21.1-NeoForge-5.1.1.jar": {
+    "jarName": "YungsBetterMineshafts-1.21.1-NeoForge-5.1.1.jar",
+    "modId": "bettermineshafts",
+    "version": "1.21.1-NeoForge-5.1.1"
+  },
+  "YungsBetterNetherFortresses-1.21.1-NeoForge-3.1.5.jar": {
+    "jarName": "YungsBetterNetherFortresses-1.21.1-NeoForge-3.1.5.jar",
+    "modId": "betterfortresses",
+    "version": "1.21.1-NeoForge-3.1.5"
+  },
+  "YungsBetterOceanMonuments-1.21.1-NeoForge-4.1.2.jar": {
+    "jarName": "YungsBetterOceanMonuments-1.21.1-NeoForge-4.1.2.jar",
+    "modId": "betteroceanmonuments",
+    "version": "1.21.1-NeoForge-4.1.2"
+  },
+  "YungsBetterStrongholds-1.21.1-NeoForge-5.1.3.jar": {
+    "jarName": "YungsBetterStrongholds-1.21.1-NeoForge-5.1.3.jar",
+    "modId": "betterstrongholds",
+    "version": "1.21.1-NeoForge-5.1.3"
+  },
+  "YungsBetterWitchHuts-1.21.1-NeoForge-4.1.1.jar": {
+    "jarName": "YungsBetterWitchHuts-1.21.1-NeoForge-4.1.1.jar",
+    "modId": "betterwitchhuts",
+    "version": "1.21.1-NeoForge-4.1.1"
+  },
+  "YungsBridges-1.21.1-NeoForge-5.1.1.jar": {
+    "jarName": "YungsBridges-1.21.1-NeoForge-5.1.1.jar",
+    "modId": "yungsbridges",
+    "version": "1.21.1-NeoForge-5.1.1"
+  },
+  "YungsExtras-1.21.1-NeoForge-5.1.1.jar": {
+    "jarName": "YungsExtras-1.21.1-NeoForge-5.1.1.jar",
+    "modId": "yungsextras",
+    "version": "1.21.1-NeoForge-5.1.1"
+  },
+  "YungsMenuTweaks-1.21.1-NeoForge-2.1.2.jar": {
+    "jarName": "YungsMenuTweaks-1.21.1-NeoForge-2.1.2.jar",
+    "modId": "yungsmenutweaks",
+    "version": "1.21.1-NeoForge-2.1.2"
+  },
+  "ZeroCore2-1.21.1-2.4.18.jar": {
+    "jarName": "ZeroCore2-1.21.1-2.4.18.jar",
+    "modId": "zerocore",
+    "version": "1.21.1-2.4.18"
+  }
+}
